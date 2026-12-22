@@ -1,46 +1,270 @@
 {
-  "today_date": "12월 21일",
-  "update_time": "12월 21일 오전 08:00",
+  "today_date": "12월 22일",
+  "update_time": "12월 22일 오전 08:00",
   "articles": [
     {
-      "title": "‘제2공항 도민 결정권·이상기후’...2026년 제주 10대 환경뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBScmt4ajZmaWF0N2dfeFNDUFRYajhaQUdkSEFwT1B5R2hDS0JRbjgyUElmX290c1JKZDN4ekQwaXcwNndLcEtDSWQtRkNYVUl5QjlxSUxQZ29BbEtfVUhwV3Nva001a1UyRE9F?oc=5",
-      "source": "제주의소리",
+      "title": "[오경남의 문연路에서] 기후위기 시대, 재해 대응체계 바꿔야",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ON0FhM3NFaGFaVzl1cVJQd2M1b0pFUEU5eS1NeUJIZm1ucUxOWVhNZDJpT0pnQkdlUkRfNzVhOFJBREJ5Z254S1A3NDN2SW9EVUE0YV9CMy1HdW5FOUpjbi1QNC1aNmhB?oc=5",
+      "source": "한라일보",
       "group": "제주 언론",
       "priority": 1,
-      "date": "Mon, 21 Dec 2026 05:06:06 GMT"
+      "date": "Mon, 21 Dec 2026 16:00:00 GMT"
     },
     {
-      "title": "LG에너지솔루션, 폴란드 거점 ESS 사업 강화…유럽 배터리 시장 다변화",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wQVVpTl9kNl9Oa2xGak1nZEJhLXc1N3dqRXQ1Rk1VQ0NIT2FzY2Y1cjQtWGo2M2RrUkJXOGVwZXZGREpqelFhdzhHczB3MFpuRkRsVlE2SzFEb3NCcThkd1lrb0tuQQ?oc=5",
-      "source": "제민일보",
-      "group": "제주 언론",
-      "priority": 1,
-      "date": "Mon, 21 Dec 2026 04:29:06 GMT"
-    },
-    {
-      "title": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0aUxBckZ5MW03QjI3Y1NNbW01SFVGNXo5bTIwTkdnS1lvM3BJMVhiOFYydTg0WkdNSE9vcmxlbnFZQ3hsbEViSFQ3bEhWLS1QOUR4czFwaDhXd9IBX0FVX3lxTE5YbnBpN2V3UFlDWXNhUm1aeGxuRG9nS3NNN0Z3SzhHZ0hQMHFZbGpzUlhuckhlZUZQNzAtVS1RNTZpazlpVjBhY3ptRWNWRUtLQlVVSjJpNGN6c2xTNGdZ?oc=5",
-      "source": "경향신문",
+      "title": "멸종위기종 서식지서 추진되던 해상풍력에 첫 ‘부동의’",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43cnZ3d0syLXRQdmJpNmdTOXlQNkVjcVBZRDJUcERIc0hxdTJfc2pFc3FjT0pPR2k2SkgyTEFPVEZIcC1IbWNrbEtvQkYwaGY3TUZBNHh6OEU5U1FzUVhLbUFlNmpOUU5mX1hIYw?oc=5",
+      "source": "한겨레",
       "group": "주요언론사",
       "priority": 2,
-      "date": "Mon, 21 Dec 2026 06:01:00 GMT"
+      "date": "Mon, 21 Dec 2026 23:18:00 GMT"
     },
     {
-      "title": "한국남동발전, 국내 최대 해남 태양광 사업 금융약정 체결",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11Y3lfV2ZITGdZTE5OX2FBdDFhejBQOEk5amRFUDA5cXBsaVFpWVdBNTBmMHVBNXFuN0RFOFVkZU41WnpxSVEzRGctNDJuZU8xVHVYZFo4MnRrOFE1akk1UGlqQ19VUzhqLUk4N1VR0gFzQVVfeXFMTWU5NkdNdVk4bTlmR3ZaM0tCakU2TlNJVm90Y0piUnQtOXE0UHVSbDZoRUg2dEpXWWtDTjNOaHNVUmFfRVV0WFRWY1h1YmVqaW5nTzZERHBxNDJ0QjN4VWxDWnMxLW02UV9HZ3h5M2ItWjM1RQ?oc=5",
-      "source": "한국일보",
-      "group": "주요언론사",
-      "priority": 2,
-      "date": "Mon, 21 Dec 2026 05:20:00 GMT"
+      "title": "[산업부·기후부 장차관 일정(2026년 12월 22일)]",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xUEpud3d4akl3WmtDSjZ4TXJIUnMxZHhaQWRFajQtM3dqNzdhNXJTZWtBZ1pyR0ZCSS1wUzkyV1pGS1hHME5lRjY5Q0NnOHhOcHNUMEpTblRjc0d5NlpJNHp0LXpJQjNfc0FxN9IBcEFVX3lxTE1YMkprbzFVYzFwUkdQNkVmV1hIRjZTeFN3X3ZwLUFCV2V4TWY4NVJNbERoRDcyeDRmcU16X3VkZEprd2NpLVVBY21KZkhtdWVNYkdabkhVd2VzQmgzdm9yTzBUTnFNQnRfTzU3dnF5d0I?oc=5",
+      "source": "에너지플랫폼뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:18:13 GMT"
     },
     {
-      "title": "충남도, 간척지에 태양광단지 조성…\"수익금 주민에게 돌려준다\"",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxaG1Vemw4NXdRU2dfQzY0UUs5bEpZajc0YzRhNDhBRklpZlJGNVl5a242VDAzeUZWX0tyZ0p3V3FVdjJTc3NsUjJ5enVqVGFyUFVWTGc0RHlGUDZoTHZTSnl6Y3h6b3pGYk5ITGZ30gFzQVVfeXFMTXc2WklabzZ5MGlxTkV1ZXBaNW9HTmlJQUtCc25LYmVzWElleUMzc0JuVE1zZTY0c2ZBQ0ZlRmIzbUhwdm80NDBTbTFxdS1USVpKS0hRMU1aekRIdDVGXzZkYTV6cTRVZ2pTWG9hbFZIdWFOYw?oc=5",
-      "source": "한국일보",
-      "group": "주요언론사",
-      "priority": 2,
-      "date": "Mon, 21 Dec 2026 04:06:00 GMT"
+      "title": "기상청, 10년 만에 ‘2026 엘니뇨 백서’ 개정…국내 기후 영향 분석",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2SWI1X18zVzV1Z1NpeXlzb003aHpuX0w1eUdYcUZqYlVhSjNnZWpEUkkwOEpVR25IU2todGVkRTZLNjczYV9QWEZGa3V2cm9EakcyN2Y5VnNhdFRPZHIxaW80LUdQQQ?oc=5",
+      "source": "KBS 뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:34:00 GMT"
+    },
+    {
+      "title": "6000억 RE100 펀드 뜯어보니…정책금융으로 태양광·풍력 집중 투자",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YSlNrQzBuSFpjY1FRZWxDaDFJRUlwdk0xdXhKSG5HTTBBU0RqbWk0RlJJSEpuS2g0RnpRWEdPWG1fMWNVZGdiNjI2R0tLQzV0aW9OczM4T0llNUVoSE1oVlBPUm9IWmhhOXJuTQ?oc=5",
+      "source": "ESG경제",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 10:20:00 GMT"
+    },
+    {
+      "title": "청년의 눈으로 풀어낸 에너지 “국민과 소통하다”",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YcDVDbFBRbXdMU1Q2YVl5bjBTRUhETUhJNl9qVndlWFpQR2hQSGJDYTg5c0N0M1E1c2xYSGtCNWc0VXV5b3hYOTlYajYzTjNyTW1kOXg1RllfXzlJMUhBQWNva1FfQQ?oc=5",
+      "source": "인사이트N파워",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:15:10 GMT"
+    },
+    {
+      "title": "렉스이노베이션, 나주서 키운 기술로 글로벌 에너지시장 도전",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aQlRlb0E0YTFySks3WFBHTGN6SFJSMi1NOExwOXRpOXZNcEdmVzBQa01XRnhLMzRhSF93WEZGQlZSVHV3RUZsNmZkcExTN0M2dHNsalFTd3UxRlp1UGFMUXNZOXJTR29XUzFaUg?oc=5",
+      "source": "투데이에너지",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:00:00 GMT"
+    },
+    {
+      "title": "2027년 정기 ‘기후 비상 브리핑’을 도입하자",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BZ2Jhc0lpWXVUdUNNSnpVdlRNUFNkWWk2amFTRTBUWnd5VWUzczBrMVFtVzJJZDZPTWJtT1Z1aWVHY3Fnc05VaG5odUhEM1JJRlBubkhXVnNrT1RqamZES2g1Yk1zYVVpZFhoS01ldjQ?oc=5",
+      "source": "매일노동뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 21:30:05 GMT"
+    },
+    {
+      "title": "태양광 정원등, 태양광정원등(원형)5m_웜, 1개",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9CczZ5ZW83ZDNGRmhTVTU1dmNwT3RVd3VORnlyN1ZSZ011VVFfU1lBUU94NWhxUC1ZMFpVZ0l2eUk?oc=5",
+      "source": "toss.im",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 11:26:14 GMT"
+    },
+    {
+      "title": "인천공항에너지, 500억원대 열수송관 사업 예타 생략…기관 경고",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NdUI0aEFDSUlKUVNYMUJDV2E0LXNDeHJwUWlfUzFtbGhrRjhsSTlzcXV1TjI5bFY4X0VGTG1XR19IQTdXODlKLWhscVRpTTVxZFE?oc=5",
+      "source": "매일경제 마켓",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 22:17:00 GMT"
+    },
+    {
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPN0QtWXpnMTU3Z056cUdRWkJnX05DVG95eWdLbUtVelVhUTJSdzRtanlMYnpfZlB2TW1Wc3d0YTZ5a2pQLUpCWlZ5eThZZ2EyOG9ORG5nWEJ2UURWNmhnRmpwU1lUeENELXhSaVhJR2daNnljcGxkY3RabGYyc0c5dTBvakJud0dFWkZJZm1VUV9uZW9udm9lODRtcTFhUHJMbDdFV1hyMjhZcHdWU3BUNXM5a0hhNFZTS29odVVQUjA5X2ZjTGcwb3VDTmwyNGltRGI5N1FpV2w3RV9MRjZDX0hPdkRtX1JCTHVMQkRVMnozOFdyazFBZktOQ2hxdEhBN3ZpaWZzbGFNWVl6REN6b1FtcHBmZzZEdHJqdjhnUDk4U0kxVWNXQ3dFMjd1MWlaa0NKcGxLa1VtQQ?oc=5",
+      "source": "다나와 자동차",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 16:44:22 GMT"
+    },
+    {
+      "title": "[영상] 군산항 해상풍력 지원항만 개발...전북도-군산시, 민간업체와 협약",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pQ3lQMGZ2NEVCOVdYc00zQ3ByQ0R6QVY5YnJRT2dYSkxKY0h2aUpCN0NWSHpoZml3aUZHY1pqeEpSZG5vSlJLMGd2eFpEN0NEYUhpYkFNdDNtc2dyeTBB?oc=5",
+      "source": "MTN 머니투데이방송",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 22:55:34 GMT"
+    },
+    {
+      "title": "크리스마스엔 스테이크? 기후미식 전문가들 선택은 달랐다",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HYk5IVmY1aGxpRFUyWDhWWVIxMzYzM0lZellGQ0I0N2FZMDhhbmh3bHJqZmc1dXZRY3JiRHMyN2oyMlk1dWRVY2VpckZ6OWxJZC1WMnJSbkVUdnFZMnBDd0J3cjFCdW9zMWppZjhKa0Z5X3BNUm040gF0QVVfeXFMTjNab3FqbklTMjlLUW9veUgzMUtZZVlvSTBUWGh4MnQtSG5zZ3lRM0RIT1BKcHZoYTVVSTYzbHFJNnJFV1ZuNXcyM1FiaERQX2R0VTZDSGxXOWh0V0s0b0NCdTZmNHd0TEdxdGhHdTV3ZkVrZ2Y?oc=5",
+      "source": "OhmyNews",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 21:43:00 GMT"
+    },
+    {
+      "title": "기후에너지환경부, 녹조, 근원부터 잡는다… 찾아가는 현장 기술지원 본격 추진",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzSjNTc1lZa0l6MzliVzk4aFFva2NKTGR0TV84U0ZxYS1Sck1WVmdjMElhXzhsRUZZbDB0UzI0UVhWWUxPT3FsMmxXc0R6SXYwa3p3V3NRa28zUG9KVlJENmMyT004OGc?oc=5",
+      "source": "코리아방송",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 22:42:18 GMT"
+    },
+    {
+      "title": "안성시, 서운면에 1MW급 '수도권 영농형 태양광 시범조성사업' 준공",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sY3kybVBUVENtM2sxUGhtQmlqR3dNZFcwTDNFMFNvSHoxYS1aS3ROSllsQkdjbU93YVRvYW5BQlZ2LWdzem5HM3pLbTlDdjlKblBRWGYzdXFScVotZWt3d0tPMXg?oc=5",
+      "source": "매일일보",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 22:12:56 GMT"
+    },
+    {
+      "title": "인천 아너소사이어티, 에너지 취약계층에 연탄 나눔 봉사",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03Vk41SC1VaHpKUXA2QV90cmd5bFIybEljQlRFTTBBeHdvSUZVZU56SXdpZV9VYUJHb1NWQ2JCano4a0ZsYTk0WWVSMFBhQnktd2kwdERPWHFEX21fbm50b29zRjduMGtXZTk2d2czRQ?oc=5",
+      "source": "미디어생활",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 19:19:06 GMT"
+    },
+    {
+      "title": "민주당 기후행동의원모임 ‘비상’, 염태영 회장·박지혜 간사 체제 첫 현장 행보",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yS1d4M3V0TXJ5S0k4ak5XNGNOTmduUDlqTzVMZXR5ZDNadWdycjBOVjNhS0lmeXJpZTVDYTVwM0diZ0dRYmZxYzU2T3lvdHVnLWF0M0RBYUtoaXVTRE5oN3NJQlc3MFNXOGg0?oc=5",
+      "source": "뉴스데일리",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:46:14 GMT"
+    },
+    {
+      "title": "한국에너지공단 \"고쳐 쓰는 것도 에너지 절약\"..'오래 쓰는 마음' 전시 개최",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzZnd1R0txRW9naDNFTlA2YWxuZnlPSFlhbm5xZjN1UVJURFh1UFdNWTRwVVE3ZXp6M0VMRTVua0Zud25EQWFJTzJZUXc5OEVMNkE?oc=5",
+      "source": "한국정경신문",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:00:44 GMT"
+    },
+    {
+      "title": "영광군, 반도체·미래차·에너지로 새 산업지도 그린다",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bb3dvUkVTN2RTd1lTMFFWOS1pYmJXXzN3bkR5RW44dl9yMjNTeGZWX2JTVnpybnVRMFRCSDVoczQ2Zl9mN0g3bnpua3BsVFJhX21ZZEtjeUpXMm8?oc=5",
+      "source": "에너지경제신문",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 14:06:21 GMT"
+    },
+    {
+      "title": "기후변화가 늘린 산림 가뭄 18일, 활엽수가 덜어준다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VYmhrQS1uNXVTQTc2WFo5cEh5YXkxWnhiUWZOQ0Zzb3Znb0tYOGxNdmg5NlhXZkVzZHhtS1FYWm5ESmpaWkxXVExmbFBHRkd3bEl5elRjcG9DWHNydm10M3MzbkVfMGYyRTd6QWhrWGctdmc?oc=5",
+      "source": "ESG비즈니스리뷰",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 16:37:58 GMT"
+    },
+    {
+      "title": "캠프롱 3구 차량용 태양광 써큘레이터 파킹환풍기, 블랙, 1개",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBpMkYzR1NfeFBOaU5tRkR4TmF1X2ljeG5pNmtaeUFUYU9uQWxLWWljdG83TWJoSWRtbTRORk9jcG4?oc=5",
+      "source": "toss.im",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 08:54:46 GMT"
+    },
+    {
+      "title": "LPG사업관리원, 에너지 공급 격차 해소 · 에너지 복지 실현 사업 가속화",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpRlRwOVZrT1BZbFRpVFRLa1VNX0RPY2dackFIaldndENKLTRoUFFqb0U4dnZzdkM2Mml5VVc0Y0ZLT2FrVzZ5T3dQUmlSUkNtNHBPU2FERDJnVDBhSWc5U2FmbG9kN2ROMks4YQ?oc=5",
+      "source": "투데이에너지",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 21:32:08 GMT"
+    },
+    {
+      "title": "고창군, 이상기후 대응 농작물 관리 일제출장 추진",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVVnFYX2U4Slhxa1I2cFJMa1dOMTBEcWpJaDBwTEg1dlBfaHRUQ21KZzRETFJfQ1E3c085UVM4bWtQcEJYY0d0cjhLaVYwQXJiUDlpUC1hcm9PYXd5bkJ0TDNLWlpRM0JKSGc?oc=5",
+      "source": "전북제일신문",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:29:02 GMT"
+    },
+    {
+      "title": "[비전 동서남북] 인천의 바다 바람에서 에너지를 찾자",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pdm5UMEc4N1dZaG1MMTdQQVRUaXZRclhSR1NXUGJuLVdldks2ZEVtTE9RWE4tTnlfc2E2ZHBQbm50MzNSelU2UTZqY25LQnUwTDFXaGVOTEMycWdDc3BVVEpFQmJvalRkT3RJa2JUc2w?oc=5",
+      "source": "인천일보",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 10:58:00 GMT"
+    },
+    {
+      "title": "\"포스코인터내셔널, 에너지·팜 투자 내년 실적 반영…투자 '매수'\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UeW9lT2FFMmJQNXBKaTdlbmFwb2RKUnZkSi1IRGY4amtZeEZvS0htdlFZRHpOTmVCUzhJb1lISVZ1YV9JdE1oVWJ4Nm1IMXFBQ3JhRERQTUpTak5FWkFnYlZZcXJiNHhs0gFuQVVfeXFMUHFYVXlIc05kakxwVWQ3WWtsOFg1S0E2R0hvcGhKQi1MbkdjTzktamJ2QVA3WEZFS2VzLUFIR1haU0pQS0NfbzRfVXd4N3Bzdi1ZSWI3cXlYNzVtY3BGSXhqRTdfS2RYeUdEc1ZjVHc?oc=5",
+      "source": "머니투데이",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:47:43 GMT"
+    },
+    {
+      "title": "[우분투칼럼］안탈리아의 실패…아디스아바바가 던지는 질문",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGS0JHTHUzRUpQVFNSWUlOWEZOckhLanRlWjhFVkhvM2I3ZkRXTDI5MmJIdC1WOFRYSWFWOHVqOUtQX3p5eGpzdzl4ZzlFX3hyU3VEZndsVkZzZ2M1bFlTUdIBYEFVX3lxTFBGS0JHTHUzRUpQVFNSWUlOWEZOckhLanRlWjhFVkhvM2I3ZkRXTDI5MmJIdC1WOFRYSWFWOHVqOUtQX3p5eGpzdzl4ZzlFX3hyU3VEZndsVkZzZ2M1bFlTUQ?oc=5",
+      "source": "연합뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 22:00:03 GMT"
+    },
+    {
+      "title": "특수변압기 산일전기, 매출 6000억 돌파 초읽기",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yOWJyUDgwZDFzdG81akN1TXpFcmxIbE1QeUdRTjYyLWh0N0pET1hDRjQ1ampkZTdIN3IyVUNibFIzd1RRWFJuOVJ6RExBQl9pa2NUc2xoLXZIeV92bXNrVkVJUzl5dw?oc=5",
+      "source": "디일렉",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 22:57:30 GMT"
+    },
+    {
+      "title": "한화에너지, 세종 청소년에 '성장 ON 박스'",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rM0FwMkdBZ3VWV0lucmdpanJVZlc5ZjMzS29pQms5aF9fTXVZVHk3bXRuZDFRWndRdkRVY05oVmh4b1A4NUlzSnFmdDNTR2JiWnk4blFIVGl4dFpOWkFidWNZT0J0VDR6YUZQay0tVlZybWM?oc=5",
+      "source": "세종시민일보",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 21:55:42 GMT"
+    },
+    {
+      "title": "전력시장 가격입찰제·재생에너지 중앙자원화 방향 모색",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RdEdCTE9fNjRMeVNOM3VqUEIybzduWWZzLXBLU2huSWxLcDBCc0M1amN2aTk5R011V2x1TE5UU216Z2Ewd01OZUxUOFlDbGVUMl8xM0F2RV9WRmlOajBmMUNpUE1salhMMUhQLXAzNFYtZw?oc=5",
+      "source": "에너지신문",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 08:57:24 GMT"
+    },
+    {
+      "title": "이재명 대통령도 주목한 충남 ‘공유지 태양광’…전국 모델 만든다",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aclk4bTRZT1ZBY0Z5dEJmTVduVmR2WFJmMEJQbjZZdTJZY3pldDhVLXBubEwzNmFmbmpuTnJiTkFwSGVuLXNieU8yTVhGUHlDaHFTeWl0T0k?oc=5",
+      "source": "경충일보",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 17:10:36 GMT"
+    },
+    {
+      "title": "남동발전, 국내 최대규모 400MW급 ‘해남 태양광발전사업’ 금융약정 체결",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93NkdrVUYxVkd1WHpVTnpSZlNNdzJtUC1ob3l5T2cyOXpuVGpUUHVNSWNuNWt0UlcwRFkxWXdjVnp1MGhFQVpqTzRKbzdPMzlvUWM5bW1EcWpQWFRzaHNManlfcGhqem1mMGZ4Q2JTNVE0cjNPX1R5SWtaNA?oc=5",
+      "source": "부산일보",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 14:16:10 GMT"
+    },
+    {
+      "title": "군산항, 해상풍력 기자재 수송 기지로…1천200억원 민간 투자",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Xcl9zelA4a3JJU0JxRFM4akdhSk93VkdEWkZUMVM0SzNJalptRDdqQVVIT3VBRWd5MlFnYnZObUlrSVBaMTFIeUNoQ3RibDlVRFN0WVREbGFXWUXSAWBBVV95cUxOcUNmT1RxNXBFN0NuSjd5ZWMyNnN5R0FyVk9KNEdKbUdOQ3RFY0dzVU1OV2lhdEVTUGhwUE9YNFRRdUdEVzY1LThxQ1VPVUJiZlI0amZtaTc5VHlZRC1rOTc?oc=5",
+      "source": "연합뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 08:00:02 GMT"
+    },
+    {
+      "title": "에너지공단, ‘오래 쓰는 마음’ 기획 전시…“지속가능한 에너지 소비문화 유도”",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wbUotXzNyNjJGQ1JqbU9nSmhfV0N5VUx3eU5fZHNWNFlFV2ZhempHeW9jLS1ZT3hGUGlNT0VrSXl0bFpSQ0xEeVJPN185SVQxcjJEM0lPbmlZbjY5YjdYaTA1bDVaTHlDbmFMQnB1aVF1M3Q2?oc=5",
+      "source": "부산일보",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 13:53:01 GMT"
     },
     {
       "title": "[EE칼럼] 유럽 전력시장 혼란이 주는 교훈",
@@ -51,12 +275,140 @@
       "date": "Mon, 21 Dec 2026 05:06:53 GMT"
     },
     {
+      "title": "LPG사업관리원-가스기술공사, 에너지 인프라 확충·안전관리 협력",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4aFAyVWtseWY0eW1ZZENITXpwZ0E3dVhTZDVubWRGRDZIMnRnSWxucmFZc3VMM0lXUU1rUkxNT3RyTUwxT3ZiRTZ1NEhMaDh1SVVyUnc5WjNiNEkyMXRCblVuYUpGQ3RUeVRpZtIBcEFVX3lxTE9tUkJrTlVHcDRSMnJWWllUdGhZVVNQaFZOU3czQ2pZNFpZX1VSSWRXTEJkbWhYUmxLM18xSGhqRU9JbUpZd3A2dHdocGZvYnFiQ2c1el9jeGwwMFZvcEo3ZHF2dEdxZjZJb1EwSHBFZWg?oc=5",
+      "source": "에너지플랫폼뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 15:00:25 GMT"
+    },
+    {
+      "title": "[특집] 농사짓고 전기도 팔고…영농형 태양광, 농촌경제 바꿀까",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jWU5iN1lNeXFjUXBMMnVieFFLcUctTWQ3TTJYQXNtUjJ5ZHZVeEpIcEhHVGZwYnc5OEtEM0RHMENOdXRxV3ZNWHVvdnV6eFMyQ1dHSFBaeXNfdXpvVlMySWI3TUtsYUctR2dnMQ?oc=5",
+      "source": "ESG경제",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 10:11:40 GMT"
+    },
+    {
+      "title": "[기후+] 기후변화로 향후 6개월간 산호 백화 현상 '재앙' 수준 ②",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZVXFlMXNEOHhsWWkzOGpwcTBnNDhFcm5XX054Q1VuZjVPclVpWFl3Q1hmNFhlZlJFQWVERVdmNkhsQUc3cmVsdGcxTmRYNm9HaDAxb3VFTlVLT2JHSWlwR0RobEdJWVNyZFd0WkpB?oc=5",
+      "source": "S저널",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:00:00 GMT"
+    },
+    {
+      "title": "[에너지이슈] 남동발전, 해남에 400MW 국내 최대 태양광 단지 띄운다...총 6846억 규모 금융약정 체결",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fZkNhcWJXeUREd1NBWVEwX2N6cThLSXBuSy1GalVFU2ZVdTl2ajM5ZjctTzNNUXpfZlRORE54UDBOZzZGUTVMMERMc3ltZDRpYTFnaFRBU0p6N2QwU01jMW1RMTFUaEk?oc=5",
+      "source": "산경e뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 13:15:00 GMT"
+    },
+    {
+      "title": "중동 에너지 시설 피격·내년 공급 과잉 전망 교차 속 국제유가 오름세",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zSFZLdzBoUEJ5U2c1TEhISlJ3ZE0yWlVxYWwzRmhMa1JaYmRkYzFDQ0w4cERaLXJBdlh0dmU0NGFLenZNNUpDVGZ0QmY5bWEtTDVaMWR5SWIzSFFLMXJ5bTk0S3E0bXZ0OGc?oc=5",
+      "source": "파이낸스스코프",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:16:00 GMT"
+    },
+    {
+      "title": "전국 7.7GW 묶은 ‘발전왕’…엔라이튼, 기후에너지환경부 장관표창",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ISjVfZXJwNzVNQjFHc3FwSkdQczJfd3VLZmo1a0NkQmNUTGJLUWRhaXU3X0dBdzFTXzhZalVpZFRXNHVuaTFKalJWT3RINUhYQUNBUWU4SEswMnl1aXczWEZCYWJ2b3AyWVZEUtIBcEFVX3lxTE1Rd0JxR3l3WG1KTU54azlET2hpaDEySGQyNldvQlhDVmNNcG5IV1JRTWxQaUJrSXlYT2hFU1hOSnozY3gzWGVXVUtwZWRLVzhSblI0aDY5SldUY2h6REQ0TVdJcTdFT1ZGOWowMHlfVHc?oc=5",
+      "source": "전기신문",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 07:26:22 GMT"
+    },
+    {
       "title": "[기후테크이니셔티브]“흔들리는 감축 공조, 韓 기후테크엔 기회…전용펀드·초기 시장 조성해야”",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xLWJWNVpGOE1WSnJFU1hpUXN6VGVKSlJRa2ZBeG1jcTU2dmVEYldVWUl6WnJnVnRVazNSam1rY1c2cnZ3UzlyR1pDaTFuZw?oc=5",
       "source": "전자신문",
       "group": "기타",
       "priority": 3,
       "date": "Mon, 21 Dec 2026 02:45:36 GMT"
+    },
+    {
+      "title": "전력거래소, '제21회 전력시장 워크숍' 성료…운영실적·전력시장 제도 개선 방향 공유",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wVTlRaExkNThqODFkM1R6ckt6ODdTV2lZRnBEcmlEaHA1QVpTUGwyRGZwRUUxdjE5QjRxcmdVVXRLU29JUnZETDBzd01SZw?oc=5",
+      "source": "전자신문",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 10:12:59 GMT"
+    },
+    {
+      "title": "기후·에너지 독립 정책연구기관 '나루정책연구원' 출범",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XUTZYZ2NHajEyV0cyVnNkZmZJbWhEaEFtaXlHb084VER1N0ZMbFllRjdrellCcjgyeTBnUGpDa1dxQm1iMkJodzdBWUM2MFByY05nbl9Sc0ZEckpScUEycTRZcFhrbXEwMWdsRQ?oc=5",
+      "source": "서울뉴스통신",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 16:14:09 GMT"
+    },
+    {
+      "title": "전북 해상풍력 본격화…‘군산항에 지원항만 추진’",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYVU4yN0otdjFmSzY0a2w0UUdzdmhuZlBZWXAwVEFDeXlPWnNzVDZMM3BYUmhvMTBUVlRmZWpIZ0xyM09tMU9NQzMyNVM2Q0lUQzRqbU4xNDN1MGM?oc=5",
+      "source": "KBS 뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 12:48:00 GMT"
+    },
+    {
+      "title": "광산구의회, ‘농업 기후재난 선포·피해 농가 지원’ 촉구 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6SE0tRjZmdGJVZEpRaWpyTlEzTm1sQ19qSDh6dkFBUGpWM2dVRFlBakNESlh2NF9sTmVuOHBrUlpWRDhqekdLRmJsRQ?oc=5",
+      "source": "더코리아",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 15:54:49 GMT"
+    },
+    {
+      "title": "현대차그룹, 새만금에 그리는 피지컬AI 생태계…자동차 넘어 로봇·에너지로",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xb0FhSkg3dnd5V0JCdVZ4UlJycDdMWEFjUHBsOEg2bXNUOEM3Z1hTeTlxZHNaYnBpckFjWFZLa1Rud1d5T3VHOTFOdnFvdzFWMmU3WkdhdGYwQzV3a2lRZy1icmxCUQ?oc=5",
+      "source": "PRESS9",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 21:00:00 GMT"
+    },
+    {
+      "title": "태양광으로 농가 소득 높인다…익산·한전 맞손",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80QkI1X25RTXJjRnljQzNuRGRaalY2bmJYQm4wTWRWaFNPS0JJQUVyNzUzMVlxWlozeEczNzJjQllTa09XQzhjQXBwYmNNczRmUXJCZDE3WkppNDA?oc=5",
+      "source": "KBS 뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 10:57:00 GMT"
+    },
+    {
+      "title": "탄소중립·환경관리 우수 지방정부 6곳 시상",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14SmdzOGNCSnF1NXkySHUzdFVHc1RldE5DcGtsTXpjVUNSLXlmVkpQRU14OWlEdlAzdl9Nb24wTHlCMUFfWXVtRFpxcU9oY0JNYkQtSjl6VlRKTmM5b2NwQW5IbTc?oc=5",
+      "source": "기후에너지경제",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 13:04:50 GMT"
+    },
+    {
+      "title": "충주 스마트그린산단, RE100 이행·제조AX 대응 전략 모색",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qNFBFZUtxUHBWWF9xbEdhMF9aSXN1UDItWGtNRGNPbllKTTYtOE9ibEs4RmtEYU5BS29qd19vYXV1Njd2cm00T25uMUQ0UlNCa1VHT0tKbncwOUpSeHF5VS1OaE5IYkdWeWZmYk5OTDl1QQ?oc=5",
+      "source": "에너지신문",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 09:38:16 GMT"
+    },
+    {
+      "title": "국내 최대 400MW 해남태양광, 5819억 금융조달 완료",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pcXllOEx6clduaDRiSW13SUVYcG9aS0FsN3hzZk1rdWg0NmQxWDNDaUZiNWZDVUJLZnJTMThwZEZCMk4zMEtZZW5CTDhtcExpTzQ1aDkzUnEteC1Cb01zLUpfZ2x4SVlMLVV6WGM0Z05OUQ?oc=5",
+      "source": "에너지신문",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 08:56:10 GMT"
+    },
+    {
+      "title": "[에너지이슈] 블록체인·STO, 재생e 사업 자금조달 한계 돌파할 게임체인저 될 수 있을까",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mTmozZ3lINVdfQ1dSM0gwZXdxb2RqallhTzV6b0RONVhsVEt5YVFWVW4tbXB0ckg3MkFqNlE0ZWx1RTRSeEJna1BhUmdVOTV1bzVDbGM3YTY2cVY5VzgxcWFIZzRrX0k?oc=5",
+      "source": "산경e뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 13:10:00 GMT"
     },
     {
       "title": "기후위기가 금융 손실로…\"은행·보험사 기후위험 정량화 확대\"",
@@ -67,28 +419,340 @@
       "date": "Mon, 21 Dec 2026 05:34:38 GMT"
     },
     {
+      "title": "도의회 미래제주환경도시발전연구회, 기후위기 시대 제주도 해안사구 보전과 복원을 위한 정책 토론회 개최",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SWWJoVTVxOTF5TjdlY2t0WDNhNEpfajdicWVEaHRrWk9vM0ZFSFVJMGN3eWdNWDlvRllKMTN6ZVBQd1cyTUVqNG9wZVVBd3ZGRWJHQjR6V2Q3MlVmUlZ1Y3ktcFpIdDJ4cG5XSEd1SQ?oc=5",
+      "source": "채널제주",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 21:44:11 GMT"
+    },
+    {
+      "title": "에너지정보문화재단, '2026년 에너지 소양 교육 교사연구회 성과보고회' 열어",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wcDQ0NTlmdDRpWUh0WXBObTZZMmtydGQ0M1V1b1o2blYxNVM3TVJkWC00U2pvTmNCLUYwY3pHQ2FyNXZRMWVrcnd6MlVjcVc1WktvcTc1VnRLVVgxOTE1NHA2QUpwQQ?oc=5",
+      "source": "일렉트릭파워",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 09:17:00 GMT"
+    },
+    {
       "title": "전력거래소, 전력시장 운영성과 공유··· 제도 개선 방향 모색",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5idzFueTc4N0lnb3dXamxRMFRZbmYyTVdiX0RxNm1CN3hNUTdmdkJCTW9UNGJXZUlGSGZwVkhmbW9WSXI4cUJKMno0RkRqSzFpMGZHbU5DQ3BVbkd5dGhIb3B2LTk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EMzc4TkxXaUY3SnhicmlieDJubFExYUgyUG5DNk50SDBFSHRHY0FMVmt6b3l1TzBEdEVhWE9OS0IzSTg5dkNnRDlmNTM5aF9WeWNJSl9oX2UyXzBBbkFXNkdMWVVuUQ?oc=5",
       "source": "일렉트릭파워",
       "group": "기타",
       "priority": 3,
       "date": "Mon, 21 Dec 2026 05:59:00 GMT"
     },
     {
-      "title": "보령시-수소연료전지산업협회-대우건설, 신재생에너지 육성 협약",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NNWZRc1k2RDdSdll1bGhzMV81Z2dDTzZITVRyTzMtRkZNUWJCQ0MzSy1yU241RkRDRWRkZDZDZWI0OWtiTmdwVTA3TEpKa1JoQS1YWEMzVWxHRG_SAWBBVV95cUxQbnZHeDEtdmtEMGV4UklSNGhfdFliYUJrcUxqWVdBemxZSFNRMHdSb3hTNTlWaXlxQTdBWDlObVJxV0w3S2FfY3IyMWVEWEFhcjFEX1BuSldaTXZLOFQtbk8?oc=5",
-      "source": "연합뉴스",
+      "title": "독일 뷔르트, 11.2MWp 자체 태양광 단지 가동… GP JOULE와 에너지 자립 가속",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EWFRndHlobVlPVWpvbEN1OTI4OW1HcDMwWW1XQXBHc0pQeHJwcXFJcGI5eDZWek1aQ24tMEdHekt3OTN3ZV9va0pPWnNLV0NHajRmWHVyZDMwZmZTTXoxSElXMjJoSDRX?oc=5",
+      "source": "https://www.2news.co.kr/",
       "group": "기타",
       "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:22:12 GMT"
+      "date": "Mon, 21 Dec 2026 21:20:31 GMT"
+    },
+    {
+      "title": "AIA생명, '서울에너지플러스'서 3500만원 기부… 임직원은 서울시장상 수상",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1YzBvank2Ry1PNTFfNHdjZmJCZGxQX2tYd2pqdlRNRFBMWVdPd3lMQnV5ZUx3YVN0eElIVHoxYW02cFdKcmZPUFlJd0NYSFpoLVRzQUNWeUhwRDY4d25YaEtYMlhJUS1rbFVoV09NMA?oc=5",
+      "source": "보험저널",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:39:56 GMT"
+    },
+    {
+      "title": "에너지공단, 자원순환으로 실천하는 에너지 절약 조명",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rZFU0S05sOTg1MVpzMFJiZWlJUFJ0c2p1dzdYMDAyNGxpeVBVT29SWU1iTWJna2dHblhZZ3ZuSEswS3hyOFN3SnljTTBtcE9ZTEt4MjRucTlKRERaMUpDYkc4dEhOZw?oc=5",
+      "source": "일렉트릭파워",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 07:52:00 GMT"
+    },
+    {
+      "title": "서남권 해상풍력 '관문' 군산항, 민간투자로 기자재 전용항만 개발",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uN2hLTXFJc25rVERjQzRXSHlmTjljbm90ajhoLXpQX2ZTQmN3VkxuYjlOaGVlTTRyQTRoR1UyTm9jNlZEVmM2am9pY2lodnpBY0F3aThHTU4xZ3UzZURzX21qZXgxT05OaC1neGRaQQ?oc=5",
+      "source": "내외일보",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 21:53:52 GMT"
+    },
+    {
+      "title": "기후에너지환경부, 녹조, 근원부터 잡는다… 찾아가는 현장 기술지원 본격 추진",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBobmxwaDc1bjd5TUtfUi1YV2V6MjRLRjhKeVl5MVJjaWZPWE9KYjhvV2tkLU84WWtCa2s2MmFBSEJibUEwV2tvRUFnVW83N3U0V1BPVERMa1o4MWpVdTlJZjY0RmlKeElS?oc=5",
+      "source": "매일타임즈",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 22:42:18 GMT"
+    },
+    {
+      "title": "에너지공단, 깨진 도자기 다시 사용하는 ‘킨츠기’ 기법 적극 홍보",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rbkNUY3NLalJTODM2VlpPcU8zVlR6QlVkbm1TWllHTHpVRWZYTExWeGpWYndOUi1fclk2cmRMeTR4OVhkb2RlYkFDSlNfbkV5MkI3bzB6dEVnNTRqb3lRaE1vbU1KX3N3eklMSNIBcEFVX3lxTFA3ZGlndnNpTVlzMHQwbUxYNkI2S3J6SzNMNnlEUWRJOS1aV2R1dDNsWld0aUJpMEd1SmxVcjhsRWZneWVfaG9lS1k5b1NxU2ZyMWI5bFY2eTBTTjFqX2hPYjJjcnFlSUtLY0k4ZUJ1TXA?oc=5",
+      "source": "에너지플랫폼뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 12:14:25 GMT"
+    },
+    {
+      "title": "모리슨 에너지가 만든 부유식 데이터센터, 미국 허가 일정 못 받자 노르웨이 바다로 간다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jeEl5QllGTFNHUEpMQmNpZFllTnZSM20yaEt1YktYbmlKQm5wUm9EX3o2ZUhfY1gzUVpDdnhLd2psNS1kSUZxYmRjS25xMFpsNHBueGJR?oc=5",
+      "source": "위키트리",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 22:03:00 GMT"
+    },
+    {
+      "title": "도서지역 전력공급 해법은 에너지전환·노동환경 개선…상생 길 찾는다",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5WHB5UFpLZnZvQXdDMEk2dUVRTEVBcEYwRlZIUDJLeUtyeVNsaXE2bU80M2k5Tm16dURqY3JNX01MWTN6ZW1pWDl4OGM?oc=5",
+      "source": "에너지프로슈머",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 08:35:00 GMT"
+    },
+    {
+      "title": "영광군, 반도체·미래차·에너지로 새로운 산업지도 그린다",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42cGFVeFMzbG4tZ1NyLXZBVExRUXIzOVZ5emp2a0Jsekx1X0ZJbzdERW9KSWJhZmNybDZwVXZUMWgtMVduMElPNU5ENUpGMlktbmIzc2dSekpwY2tzNll3?oc=5",
+      "source": "세계환경신문",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 09:24:47 GMT"
+    },
+    {
+      "title": "안성시, 수도권 첫 영농형 태양광 시범사업 준공식 진행",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9USF90am42a3RGdHM1WDZsd0FrYUEycFpodVRIaVAwUDhBUDJEVGY0UXBWUENmbWdPdkNiN2pwOWVGem9ueG1TcVhfZUpmRVB2dktmUkMxcVhuTmgybGhlRHptSUJ4T25s?oc=5",
+      "source": "수도권지역뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 22:50:22 GMT"
+    },
+    {
+      "title": "밀양시의회 이영자 의원, 이상기후 농업피해 전수조사 촉구",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5faDFVdDBSS0tCNXB2MnFKT0FlR0FYZ2VLQkc1MW5zTVp4ZlFWUHVWcFdTSl9jajg2YWxseGhSelZnR2dPbjIyTGNTSE9DNDlRS1JMZXgzc24xeHo0Q0VpemFSWDZ0bl84Znp4bjQySnQ?oc=5",
+      "source": "신아일보",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:08:21 GMT"
+    },
+    {
+      "title": "[포커스] 종합에너지 기업 삼천리의 끝없는 변신… 부동산 PEF 1호로 판 흔든다",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QNkZHSm1nNzZQMEs5aFg5WVdhZThMOURnbWZkYkZPRWliRnZaZEpCOGYzUlZqSloycFF4dFJhQlE3TnQ5V0ZjaVljY1ZYSmxsU0JMZjFnUkhNM2Q1UWI0eGREazZMR0lpelZYdkZn?oc=5",
+      "source": "산업인뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 17:22:57 GMT"
+    },
+    {
+      "title": "[우분투칼럼］안탈리아의 실패…아디스아바바가 던지는 질문",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KU0llMk82aDdNMmNneThhc1M3dHc1WDR1Mk9CekRleUgxMDdLbjF0OTJQOUtOM1BhekgxWmtnVVVKa1FtaXRBUm40RF9weVRFVGc?oc=5",
+      "source": "매일경제 마켓",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 22:00:03 GMT"
+    },
+    {
+      "title": "RPS 마지막 육상풍력 경쟁입찰, 공공트랙 신설",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aYm1KcWhmR0hrQ2t1NVFpRHpfQ3FRSVZzZkxQdFBVekFINkgwWkplT3hhaDFZeDJSTXVpb18wUmZHUnMzMG1yMUw3dzJIYzJNWU9QbGtZUUZhUlFRdnJwRkJ2UEJCUQ?oc=5",
+      "source": "인사이트N파워",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 22:53:02 GMT"
+    },
+    {
+      "title": "한전, 국내 태양광 인버터 산업 생태계 복원에 속도 낸다 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtRHp6QXBYb1U1TVFUVjVYcG5Bd29TQW9odWNBd1VtaGRNY1R1bkJoMzVfN1Y3YWxBVzRYSjZLSG1EM3I3bEkxQjdwOA?oc=5",
+      "source": "더코리아",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 10:41:50 GMT"
+    },
+    {
+      "title": "보령시, 수소연료전지산업협회·대우건설과 신재생에너지 산업 육성 협약",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zdHFmSlVJWk5CRWVfUmVGRUI3aUJDdkhHZ2t4WElnOFBlVjNvMXZLWUNxNzN6aXpkSDkySTBSekpHc3JtWnEzZFFDdEE2dTllOHJzMERB?oc=5",
+      "source": "뉴스21 통신",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 12:46:37 GMT"
+    },
+    {
+      "title": "한국에너지공단, ‘오래 쓰는 마음’ 전시 개최",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EX2JHTlpVUElaUGtNVkFfcG5Wb0x6U3FPcGNGb1g2WUozSnEwOUJlcU9YQkV1NHVCaHdnWmloUENsU1RlbVNpUlp0dGE2cVQzSXRHSFRhc0hPTmF6NUxOX2pxMUJSbllLYkE?oc=5",
+      "source": "천지일보",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 14:15:20 GMT"
+    },
+    {
+      "title": "브이피피랩·그리드위즈, 배전망 ESS 사업 연속 선정…재생에너지 접속 확대",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zZ3B2bG1jc3lZRnVYVmVscjBTY3VFOHM3Nk9TTW1GS1gxNWxZLU1qZ2xzSjA3RDVlX1pwTXRsa2lZeDJrc2JTSm5vNXhESi1xY0lRRmMzZ3JOTEtMeXc?oc=5",
+      "source": "기후에너지데이터뱅크",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 05:10:03 GMT"
+    },
+    {
+      "title": "아마존, 원전 전력 20년 통째 계약…SMR도 검토",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45YkN4M1NzaVQ5VmJhbjVVQ2dQVVdFZWEzSGhtVHpGdE5fTFpMRGM1WEVUN0cwNFJhblN2d1pWSHBlYWw2N2tKWEg4alY2V09jaXc?oc=5",
+      "source": "매일경제 마켓",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:08:55 GMT"
+    },
+    {
+      "title": "서울에너지공사, 창립 10주년 맞아 지역사회와 온기 나눔",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VaVhuWWM3Q2hHUW9KT05rWi1HX2xRb1Z1TGNCZUd0WmMzczFjTnotMzFDb3FGVGI4YXV0eTdaRERFMEhNUGVFMDZmSHo3UW1nSm1fY2s5Y1BEaVNMTjEwMTVOM0V2aVJ0S1c3ddIBcEFVX3lxTE9OekJJVFppa1NZdW5BX1drdVlBckFrRE5MbTU4REdieWgxS2lEUkVDUk5GMHBVYkV2b2hEbG9saHkzLW11YlpCRkI5bFd4OVE4TTV2bkVnUFJ6WC1jVXAzcjZrdVd2R3ZaNEpDa05fVTY?oc=5",
+      "source": "에너지플랫폼뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 11:33:21 GMT"
+    },
+    {
+      "title": "호남대 학생들, 해상풍력 캡스톤디자인 경진대회 최우수상·우수상",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DMWx5TlV5aERGX3NfODVHb1hqVGFteXFKZXkyMnh1ZVlCUDZLWU5FbnNBa01xeXVjSVFTSkd4aDkwUFJNRm13czlsdGlaQQ?oc=5",
+      "source": "전자신문",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 10:01:20 GMT"
+    },
+    {
+      "title": "서울에너지공사, 창립 10주년 맞아 지역사회 온기 나눔",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DOE5VdWpPUndBNjBLNHd2UW9LOW1IaVNnbWFIeXRUaEFTcWJaM1hJV0FfMmpIMHJiVXpfNG02UjFjQ3NrcmVUT08zZWFWMHR0SEhiMFVBSlhQUGU1am1PdlQ5RzJaUQ?oc=5",
+      "source": "일렉트릭파워",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 08:21:00 GMT"
+    },
+    {
+      "title": "원유 생산부터 LNG·해양플랜트까지…에너지 시장 변화에 국내 증시 '촉각'",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTeG5qcEhCS1c3ODJYcWNFeU5SMmozYjRMaV9zSmxsUnQ3RWxvUkdHSWw5am5seVFZOUYwR25BXzVuVlNrMGxxMVdRVjFmY2dUeDlKcllhaVUzLW0xS2FELWIxbHJiU2dwbEFubUpiOGJDU0XSAXdBVV95cUxNVU1SejBLS2luNlNSb0toOG5PR3k1U0QxcnVhSTc5TklUbkp2SjB0RWRqbDRGV0w0WjJxUlZUN3NSSzlDMXVhU1VIaEJZVUdwcWRTOEF6SkR1dW12OEkySEpMOTk1Smp5QXhlTXdjV2ItV0RhSkVWVQ?oc=5",
+      "source": "핀포인트뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 22:15:50 GMT"
+    },
+    {
+      "title": "내일의 공공과 에너지, 노동을 생각하는 의원모임",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DcVFhRTVUYmlhRGFkQ3NxekJlVDFhQmYzZUthRF9kM1VRclpfTzhGQ19rWXFRVF8yRUF1QVNaVFVEU2dBRWgxVENZOGFUZjFnZzJIRVF5Q0pnNVZCMC14Sg?oc=5",
+      "source": "뉴시스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:00:44 GMT"
+    },
+    {
+      "title": "충북도, 금강수계 재생에너지 공모 158억 원 확보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xRE1yWkNxUWcxTmQ5ZzQ5ZzVnWjJzVkJFOWNmQUsxcUZ5Nm9McFNuTkZzbDlUMmNfQkE0X0RRa1lFN1J2QWhoQVI5RkpiUlhpUlpGQVJLUmEyQmg5T3NWNVFGbFV6MjZMZllIUUw3T07SAXRBVV95cUxQUTJYQVJsb2NOYVh3NGlicmVZUW5JZmNndmMzZEo5R2EzY2o1S1FTV0JQbEtHd0VwUEhMV3JGaWtydDFsc2RkeTFNTmxsY2FxcG42RUF5RjBia1g1Y3MtbFRBdUdvT1ItM1ZPZjBZWFBCRFNxYw?oc=5",
+      "source": "이뉴스투데이",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:10:00 GMT"
+    },
+    {
+      "title": "기후·에너지 정책을 경제 관점으로 연구…나루정책연구원 출범",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55OGxVUWhlc1diWU4zMUFsa2lvZWxZTWpBSVdBMFVBXzBIZFhhMnIya0xuNUFzVmN3MVVNeDRxWTFGVXFkb3Z4dnd1S0FqYjEzd29XcFcwTTAtQm1hWkpqWmNZMkVscmUzR2c?oc=5",
+      "source": "SBS 뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 14:21:23 GMT"
+    },
+    {
+      "title": "한파 속 도민 건강 지키는 경기 기후보험",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHS2dKaWlKMG5GUzlaQVpPeG41eHRvbjhqM3lZMFBjczI0WXlTOEhITDc1T09qWVVzRUlNZXljYnRBY3kyVElyWldLeXVGRHpNVGNURnJrdWFhNWpPUkJ4Z05QVFhTUUY2bnlWbmk1M0o?oc=5",
+      "source": "인천일보",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 10:30:00 GMT"
+    },
+    {
+      "title": "'가동 발전소'까지 사냥…포스코 합작사, 인니 재생에너지 인수 공식화",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nblc2RXNnZlFHSXUyNFh1QkVYVHRzRkRObE9WeFJSaFhpYXFNMVJGVFgtRndXby15NE1rSzk5bEJVY2g0UU5mRWsyRzUxT1ZUcndPSEVvRnRvbXZKbEZaQ0NEMERSLURGaG13?oc=5",
+      "source": "한국신용신문",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 17:23:00 GMT"
+    },
+    {
+      "title": "중원대 신학협력단, 충주서 산단 RE100 네트워킹 세미나",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fRm5rWkpRQi1pZTRkUGdNMlV4MU9MdjduNndQMnNwcjBzdG5ZZnNqYUxNb2lRR0NLTXZyYkItQ0FqSzZTaVgtLWlTTk5TQmdCUzZUYjktel9mT29oNjg0Nk5LYzY?oc=5",
+      "source": "중도일보",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:17:27 GMT"
+    },
+    {
+      "title": "전주시, 기후위기 시민과 함께 대응한다.",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OTzIzMnc0SWpvUGpIeWFrWU5ST0RwRkFycUNIek42NHplT2U2YVpzRTJDbzRaS3lGVEtjR2lZTGtlNGY3LURSME4ySWdCWXRkeVJZUXlJN1lSU0tEOG02clRR?oc=5",
+      "source": "대한지방자치뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 07:01:00 GMT"
     },
     {
       "title": "세미나허브, 2027 전력시장 제도개편 세미나 개최",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrQllaMEk2ZXBSWVJzU2c0a0M5S0E4bU9ERlVtUGE1U0UxZkczV1JDZ0lyLVJnUXowSUNwQjZ5YWJjWUFuUXViZTNWSHIwVG1zUlJiRzBTU1QyYWxJT25HcUdvcDBXWVdzYmlNbVNkN0I?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuQ19tNUZpcW5ZM3o2TjBuV0NEVjRMU2cyV0k5c29hTHpKa244QU5lQkFOSi1jelE5bmJkUmZucUVuV3VCYTdlM1U1Sm9SZk1KZnBMVy1WTy02Q0o4UGJPTVp2NUZaNTlLREVFZ3d3bUlSQQ?oc=5",
       "source": "에너지신문",
       "group": "기타",
       "priority": 3,
       "date": "Mon, 21 Dec 2026 06:00:54 GMT"
+    },
+    {
+      "title": "대불산단 재생에너지 도입, 자금 부족이 걸림돌",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGWWE1Z1V0RFFUaWR5Sl9BZjR0Uk5idnZ1dnlWdXRmLThiWDljYjd4STJWcjFPa0ZfTlBxQmtwcDh2cUR1QVZ3dl9IVVBfZ1k?oc=5",
+      "source": "영암열린신문",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 11:34:00 GMT"
+    },
+    {
+      "title": "기상청, ‘엘니뇨 백서’ 발간…한반도 기후 영향 분석",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44R0dsR2Q2TVViNGRvd0VkRG5mSWEyQ3lYSnNVQ1B0eF9aQ2kwYjZVSWhQT1lrWi04R2lxekJydjV6eUZka3lWWkFrTjJaZVNSSTFrSEljUllQSGVacE84ZVctS3BXck5qVWhPRdIBcEFVX3lxTE9LSnVoUGdvZXhwRjFTSV9NcVkxR0FjWWRVMTVSNENGMXk3TnFBbkl4OVdnc0pMNWNRRS02dWVXc19IWXEtb2xOdFJUTENMVDYtWXM3alZfZmlISDZxWmpXT281eUkxTnltZFh2RHB4Uzk?oc=5",
+      "source": "전기신문",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 07:05:54 GMT"
+    },
+    {
+      "title": "군산시, 해상풍력 지원항만 개발 업무협약 체결",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sRDZzVVp5TE1yVGVLa1F6MklwQk5PajRNMEdxS0lmY0ZwME0zX0s4U3NmNGVVSTN6eFUzYkVaWXlDQ1llYU94Z2ZCV2dsZGpsRG9MaDlUTXMxcHdRSUdEeUhB?oc=5",
+      "source": "대한지방자치뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 08:51:00 GMT"
+    },
+    {
+      "title": "전북도, 영농형 태양광 단지 조성 위한 도·시군 실무회의 개최",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtNW56cjZ1ckNoNzlJNUFGbGpOQkE0dGtPaGExUk03aDFMWDFHX2hVM2hDX3kwNFZpMlJIWGMyeFdEWjFIRDc5ZzZGWkJYMVR2UFNKN2lSU0RUeng1LUdzRUIwTTA4bzVwcW5HRkNndFItMTFN?oc=5",
+      "source": "글로벌뉴스통신GNA",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 14:10:00 GMT"
+    },
+    {
+      "title": "제2공항 도민 결정권·이상기후 등 제주 10대 환경뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjXzBnbERVTlVISzk3am9FVkNobDU1N2d6MWh3MkVPV0NMMUhoSWJQMkJXa3B1bmhOXzZOQkZoWjQwRzV1clBxQXhZTTdRRUZMRk1kYkdJcDlEbzDSAWBBVV95cUxOQWh6eGhsRXBCTHd0WXhITDNDZV8tMTk0OWpLMWlkUW5UWmI5SUd1Z0hIdVE3amVQTlU4Q191M25CZVg3bzZqNFpTbE95V0s5UnMyeVRYMlJhTlBFWi1tVHM?oc=5",
+      "source": "연합뉴스",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 08:07:46 GMT"
+    },
+    {
+      "title": "2026 한국에너지대상 수상자들이 16일 서울 중구 웨스틴조선 호텔에서 열린 시상식에서 기념 촬영을 하고 있다. 맨앞줄 왼쪽부터 장재학 한국에너지공단 본부장, 김영진 삼성전자(주) 파트장, 오일영 기후에너지환경부 기후에너지정책실장, 최재관 한국에너지공단 이",
+      "link": "https://news.google.com/rss/articles/CBMijxNBVV95cUxQZnZGdWx1aEN2Ti1PQlJEQzR4U2c5ZDhTVHdBaTdOQThVZU5zWmZfVTVxWWdmT3F2ekQ1TXFmaXJnaHREemNTWFQzakw3NGhZNGRvWWV4V2oxUE9lTXVJN0NMbm5iZ2Jza3ptMngtN2NBZlN5aDg5eWJvdlBtMzhNX2xsLUVEbEFBeS0yTVFRYS1ReE81VmVUTmZ0ZzhUY2JNY1F4NkJTZ2VaWm93QW90Y2Vmanc0Q0VpUWNyZTRaMmpCdGxRam5BT3lwODAyYnNzYk1xYzloMkY0dWM5SlItOU9heXFtZk14ampYS3FyWkl5MldQcE05bWt0UzluRXhfb1ZuV1BaWDNxY2FJeXFIb3NjdVdzSi1VYUdoTUpHZUlLaGVyYjhEUTdRMVQzTEN4N3lSMmQ1SlRGUDQ1c2FIYndDX2pOaFdBeGQzQldOdnI2UC1xcDl0UXFQWDd6ZUVVMExPSkZEY1BFWVRxRzRpcXV3X0FDNDdZSzhDRFhNU1dwRU1pVWJLWTNSVHJ1eUlTMklPX2pfbm5GUTNEVS1QOG5PT0ZqVXkzdWJuTlR4RVdmVC1PVWhCQnlaUHBRM0RMelR3Mm1VcnhUbGVzUkpGay1CbGF3WlAzR09tUjBtcmY4amZ2WlVHUkNQX0JPX1d6c3hNTEZyQXUyQjlXVWxfd3lVcUgzV2M1NHM1QTBCQnBhN3oxVVZyY3puQmVCZGFId0V2OE5ocDlNNG44MEF5aWwwMmNtcm8wclhDSVZMdEFYWlpiRTZtV3pSQzBHMUxCN253UnRGQ0Y3UW1GZ0t3Y2dEVlh6N0liMm9JMUZhM0l6WXJ1dk5DWmY0U1llS29TN0Q1OWQ1NzdybjVULXRIa25sSEsyckVPOGdTa3dBSEFCaFBvbUx4M0FXR1Z0bWlMczFoeGNYT2FpamZXNXVNdzJ2dE9Lam1ZYmplSndaN1NZMVRQTGNuV051dzZJcU96UkFCUFctYV9wdnVDVko1MW1jZV9Ud1diN1hMakduWmdvQjAxYm5CUVN1RkNlVk9OTWo5cGwxMXhtS0FybHZ1UnlyZ0R1bjh5UVUyZGU4ZjRqd21qelpEZ043MEVST0NCc2FfdEdDekdhT0p1NHBKZHc5NlgtcnhadVVDWk5vdHBSREUyZk9iZlQ0bUNSQTFjVU50dkI1RENTQlItRHJ0dzdraGRvOWQ2ZzFKcHA3UXRDU0VKanpVU0hvZ0NGOFNyNGhEYXRvOGFjb19MQUp0cVRNQWtOczFWVTdXeXVVc0Z2RGl1c09iNEtRM2x3X3NJQlFqU0NtU2VTWlVLdkktQ2hEeXlDaHl6ZlVtZm9XOVJLM21IUkRMekJxeVp0LWVPR0pIZ0NDUXpjWkx1TjRqUTJ3TEZEb1VQTWd1M29hUGFKWGY4bU1JRTh6TVE4SFYtemdwckk5ZFdsWDlNYkE4NUpHWnVsdzB3eVhUUG1obW13U2MyVnRwN1FlQTB4Z2NHX2RoVGxMQUJGcFFRcnloLTlCeE0yVG1kdS1HYTZyOFFHTzZsQ0dZZkVueUJpaUV6RmdvWWhQMXBuM0FGM0hwZEFEZ3R0UUd6N3ZQa2VUdmxuUGZpd3k1U1hSY1o4RmNoQXUwbzlkY3NGVzlsSVVQZGJ6a2tkLWFSVWlBZXowbVhIcnFEYTRvaVRpZHQ2QklIdWRIX2M5SWtYeThHWXl4TGthWUcyRlNwN3hrRTBmR1VBdzg4ZXVGU2lYTzFQWkptMHRubmJDbWtXNU16Q3Z6VlFtYjVhMHJsTUtYSTM5REFEN1dEZHlGb0FNVndKVUVVZkdJdUN3c0xLU3EyVkRrUVBpck1lT0FqYktTVEdqMXBsU3VuN3AtWDREMm5UeGlWTmFIc0Yzd3pzWk9EWmFCZXdhV0xwWlJ5Y041dVY4MHdSZTZmRE11Z0NHajhxeGVqRF9TemtiZ0h3a1NSZ0VKWkdVZzNYZm00Z0ZZMEFYc3ZkX3pla29abWlYXzF1QXhZRVVBZHRaN1pTWmdidG1pLXR5aWlGbjdocmtoMmo4MFpYNHF2LVhYUGdBZmFsNVJXRHRaZnpEUDd2VTc4WjBPVjFUclJnRWlGaFdWUzVvcG80Vlc5WEtkYnRoSzVHM2ljQ3ZPbVp4WWs0T2d0SmxkSXFib0dtZFppdFNGUjV1T2ZSbDZ2dlNyZ09hcVpfRjliamdaN3BwZm9LZVFmVi1Ebnh3Q2xQbnZHZXJrV3E0ZVVBbXFtZ2l3TDVKbEpBUWhQSEF5Mk5MSWxJRDhaTnVtazUxTFVaUjc3c2dMa2ZlaUp5ZDRiQXo4ODJ4ekhRWGkxTjA5Mm5oQmhmdXBIVkJaUVhMb09nWWlOeEhDS3B2cm43Y0ZvMHdQSEtGZ2UzLWhOWHEwQk1RTG1kaGdvRWNlUFVLamtQdk5NYTVadzZzQWhmSlkwVnVYcUlyOG5yanVfN28wWnFvcWlkcW5OQ1ViZ1JmbWVFZ2UzVkt0R3oweTRkeGdoVVQxTzhkQU5rQktTVlFVbE9pVl92bUZPOVdsSUJxei1CZGluMENzQjFJdlRfeVRpQ04wTjVNT2YweU84d3Iwd08zckRneTJoS3p3SG1kR1laSlJHTGpkRGlxSU81VExocWJ0YWxOTjFZR3NoV2dRV3JLaUFzX3NYNWV2dXgwVE4tQWd5TVlYeXBmd2VKMFhiS0MwMmVsRjlSMURsc2w0a3lPZ1Z4T0JLdy1nZllIb1ZqWHkzYTRGWjJzekw5dDM3Qm9PMzc3MXY1bVRpU3pTbWZoQ2c5NkJ0SEU3QXcyOUhxdzNvRGFRdnVRZnFSeGVGS1VPTkR1SGN1RkNEMzEzRmF6bzhYTmZrVTcwcElBM2lWTFlKX1VfMDRmcHF1U2J6endOOWFramI0eV9PUGZRNm9QOVFHNDJCRnU5MUtibnhGckViNjEtb2tNd0MwUFlWX2hMeXpfOUVwMXFsSWUxZVpiM0YzVW1hazU2bzZHdUFCN2c0b2tlSEtkcG8wekFRNzFZRmx5M1U3TUN1cHhhRV9HbDQzQzZReC0zN2lJMlR2YThOaThIV3NWNWVmbUx0ZHFXdFFPNlFKdmY5TC1mQjNrTXQ3Y09zYVFjZGlraEZXNE5SeF9hTUp2TGc5STRJNEtUaDZVZ3lnNjdteHk4c1I0SHJYc1pGWDczZGJKTUw3Wm9YWFBscnZRUkFvYzRwa2szQ08wX2dlc240bnNQT044c05zTnpDYW5raVh6cmpJNlp1dm9RRWpEZw?oc=5",
+      "source": "전자신문",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 17:23:09 GMT"
+    },
+    {
+      "title": "영광군, 대마산단 미래차·묘량농공단지 반도체 특화 추진",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aNGp2RGc5ZGlWRmY2V0I0a19LVzB4TXN5WHQ5azhDdUg2ZjRWQmJYS2duVWktdE5XZ2V4cjVGM25Kc2J5WXBTXzZqbVhjd0hCLXpySA?oc=5",
+      "source": "이투데이",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 23:05:00 GMT"
+    },
+    {
+      "title": "전력거래소, 전력시장 선진화 방안 모색",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44cFo3bW1lZDFab1BoTG5WZ2Rjb3dVWmtQeEFZUklaTnpmU09sT0RydGdLcV9IOFQ4RW5HVU5tVkg1YmRQYlBPZ3Nqb0RWUEFtX284WXdVWGpsVzZjZGZVNGcxMWg?oc=5",
+      "source": "국토일보",
+      "group": "기타",
+      "priority": 3,
+      "date": "Mon, 21 Dec 2026 07:50:07 GMT"
     },
     {
       "title": "김성환 장관, 2027년 재생에너지 10GW 이상 확대 추진",
@@ -99,60 +763,36 @@
       "date": "Mon, 21 Dec 2026 05:13:43 GMT"
     },
     {
-      "title": "기후부, 탄소중립·환경관리 우수 지방정부 6곳 선정",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmWTV2dW9RalkybGtxWWt5UVI4cEVXLVpicU1PV0JUbnJYTV9UYXoybENJbi11ZVRUV1JMbTRqeG5JSl9Cczl5Yk05YjZ6VzRRM1lLbXFRUjBhSFJSUlAtNzNVb2dNeksxWGx4VtIBcEFVX3lxTE9xbHNvNkRZXzZ3aEFUZWdkVDVkMVdqMzY5VDJRYmliT0FZeGgwZ0stM0ZBRnlhM0RYTFluNG94SGlJNHNyZTNWWFFyMjY0RDVRbTBqSjJTMDMyMnQyc01OTHJXTHMwekk1bFFhbUdqdXk?oc=5",
-      "source": "전기신문",
+      "title": "예산군, 주요 교차로 3곳 기후대응도시숲 조성… 미세먼지 저감·탄소 흡수 기대",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWWkhWNHBfWXU3dkVxaElrZjlhdnNHZlRzNW1INXdzSGswZ2FSQzN1S19DTWlvM2h0c3N6Um51d19sWElURDRFUlFrVlpYY2JfMEFvbEIyMmlLZ3hEY2p1bmNVaXNJd29BZFA3aFpR?oc=5",
+      "source": "아산포커스",
       "group": "기타",
       "priority": 3,
-      "date": "Mon, 21 Dec 2026 03:50:14 GMT"
+      "date": "Mon, 21 Dec 2026 21:06:24 GMT"
     },
     {
-      "title": "[기후 유니버스] AI가 앞당긴 기후 둠스데이, 함께 되돌리자",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JYWpEWkRmdFNUNUkxQi1ZUnRFT05MMklINWlDSXpQaWM0UzR5ZzhEbThPRHF4VTFmdVNKTk1Cd1o4RFdiMGNzdE9yYW1JbTlubVE?oc=5",
-      "source": "더나은미래",
+      "title": "남동발전, 국내 최대 400MW 해남 태양광 사업 본격화…5819억원 조달",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xclNRWjdvRkNBYkQzaS1HN3ZDaFlUcTdMVXZfZVItSURlLXVUY0paaWx6NkgxUzQ0MFVEMDllQ0ZIWWxyUzM5N2pZS3dLVVYzaFFjQjA2ckdpc3c?oc=5",
+      "source": "에너지경제신문",
       "group": "기타",
       "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:29:00 GMT"
+      "date": "Mon, 21 Dec 2026 06:19:43 GMT"
     },
     {
-      "title": "포렉스자산운용, 발렉시온과 신재생에너지 사업 MOU 체결",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iZTc2VmRlWHNCY2loV1V3bURKNEk5YWczRmttUnF6SlVvaUhfOVUwcWQ5TjVnS1Z4bmVOdFFTUkdFUEthdks3NGNaMG1kNzNfWnNDVm5zNTBKR2NDcnFPZE5LWnU?oc=5",
-      "source": "서울경제TV",
+      "title": "[패트롤] 여주시-용인시-이천시-경기광주시-성남시",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tOGIxRWpvZF9veVJDd2gzM3EyQWVRT0VhT2RRTWd3eHVVRS1DM1hBZzRSakFuR0p5SDFUOEtGUWY3b0xoZUZmQmoyTWltdi1UU3BFSzUzQUdkeEk?oc=5",
+      "source": "에너지경제신문",
       "group": "기타",
       "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:11:47 GMT"
+      "date": "Mon, 21 Dec 2026 23:29:35 GMT"
     },
     {
-      "title": "현대건설, 남태평양 초대형 에너지 사업 수주 | 뉴스 | 현대자동차그룹",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEV3aHZpZ1k4QmhsT0g4cEF0bFJFOFF5TjZDeUlMV2pTem5CUElzTlV3WmhfYk9mNFJVNGE0RlRPRUQ3NlRCRUFwYU9aQ3B3Z1JpZUVWbTNWdVktMjFtaTNxZzRzb1NDN0I1Yk5rMk41NXVwR2Y2QkpJaHZjV0JCNWZxVUZwQ1NzT1k0UHg3Qk9EWVFpdFIyQmNhaXhza2Iwd09zbjlyRldJcnl2OTlsTU1B?oc=5",
-      "source": "Hyundai Motor Group",
+      "title": "한전, 동서울변환소 증설 인허가 착수…“더 늦추기 어려운 상황”",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0RElMUnVzUDc5eS1pV1ZYeDc0Z1lrakJpUGJZU1RZc0lMemdKMERhX2piRlF3YzBiZWxiZnBsX19IZUFzNWp2SVNRTFMtSDhHVk1mclVsVDloNk1QaVE?oc=5",
+      "source": "기후에너지데이터뱅크",
       "group": "기타",
       "priority": 3,
-      "date": "Mon, 21 Dec 2026 00:32:00 GMT"
-    },
-    {
-      "title": "전력거래소, 전력시장 운영실적 및 전력시장 제도 개선 방향 논의",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SeHVTVmItemk0Ti1XVGdDdmVHWkpEYmdjQ3BGMWRPZWJEaXM1MjYwYU12WXZKNDhJZlJaQWJ6eFNxZFRRaS1XVnkzcm16Y0o3Vm9WWklsdVc1dkZXM3hHeWxIV3JFRDB6RlVVM0piSG5Ddw?oc=5",
-      "source": "에너지데일리",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:51:56 GMT"
-    },
-    {
-      "title": "전력거래소, 전력시장 제도 개선 방향 ‘논의의 장’ 마련",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BWElqXzJpZGVDU05jOTY3akVpYm56aERxTlV3cDR0X3oxUnlYX0VOTUpDeWpEQW1iV1VZTTdKa2FpWXdGbUV6SnpIeXpTQUJ3RGthRFdidWJocjNLSlNpck5EM2MyZW1UOC01b0p30gFwQVVfeXFMT2pmTnFiQlU4TlJXLS13Q2xsT3pyQmFvTlFiRUJ4NExmNTJnRXNMSGRwZXRaU2RTRElaTGRoaklvaWNRNkV3N0xWM3RNNXNxZ3IyRHJyYkVrRG1CMWlMUkV3a19GRHIwbkk0eHlIZXBPRw?oc=5",
-      "source": "에너지플랫폼뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 02:26:13 GMT"
-    },
-    {
-      "title": "'2026 전자신문 기후테크 대상'에 한수원·기아",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxS2pKb2o4VGdhb3VoV1hXM01GNEZCZjhaeVZTOEdsUy1CcjNMbGtiV1JiNlZseUdVSU5zdTRLbHdweVZ4V2xGRmVuUjd0Zw?oc=5",
-      "source": "전자신문",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 04:33:33 GMT"
+      "date": "Mon, 21 Dec 2026 11:10:03 GMT"
     },
     {
       "title": "산업교육연구소, 2027년 기업 재생에너지 조달 전략 세미나 개최",
@@ -161,646 +801,6 @@
       "group": "기타",
       "priority": 3,
       "date": "Mon, 21 Dec 2026 05:53:41 GMT"
-    },
-    {
-      "title": "진보당 \"통합발전사 유치 추진 경남도, 재생에너지 예산은 삭감\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zbVEyanlsVm10MEtRT1pRUmJ5RjliOGhPMTktMVlJbktlR1dkLTk0VU82a0Y5bllDdU5tN09zSWNjcXNWYlVSWDJsZG5WVThENk1XMVdFcUFWdUHSAWBBVV95cUxPdkk1Ykc1REdNMC1sQUNZLS02MHh3cF9HV0dYUjdBVmZpa3hpaDdQcGF4RjNsR0ZYNkVuLTB6bTZISG4zVnVXQ3I5eWxBUy15bGRVNnJUcTBJUHVxOGppUmg?oc=5",
-      "source": "연합뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:32:51 GMT"
-    },
-    {
-      "title": "AI 확대, 2040년 탄소 배출량 최대 11% 늘릴 수도, 1.4% 줄일 수도",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtWDZvUml1Vlg0aE1nM1JMT0V4R3RVSHB5RE1vdkVEa0VvQ2M3ZjBEZDlqeVV0a3VRczVObHFfQlh1MFo2RkxvZ1luX0pDM1hKM0lxaDJ2RDFFekxxZWxqNFI1Yw?oc=5",
-      "source": "에너지경제신문",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:03:24 GMT"
-    },
-    {
-      "title": "육상풍력 300MW 경쟁입찰 개시…유니슨, 국산 터빈 공급 확대 나서",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aU3ZlNk9ROWtYNXpqT0JiaE9OOEpsUjBpSksxM2RiQnNIamhjRzZseXBOQ1pmNVhSVWhRa1l5dlJQUm1ZdmZVRGt0VExwNHB0cVZjUmhrR3VBMk5qRVE?oc=5",
-      "source": "기후에너지데이터뱅크",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:10:03 GMT"
-    },
-    {
-      "title": "LPG사업관리원·가스기술공사, 에너지 인프라 확충 협력",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lR1AzaDltZzlmc1pjbmJEalk2d3FNTU5LczAtQnQ5aTRnTEFLSnVqQ3JLMjlxSTNxcV9GTHhNLVdab2xBOC1VWmRKNWpQWnJ1Yy13Q3NScGtpczhuUXRSSmFndWdHdllQcmhSTlpBajU?oc=5",
-      "source": "에너지신문",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:47:34 GMT"
-    },
-    {
-      "title": "브이피피랩·그리드위즈, 배전망 ESS 사업 연속 선정…재생에너지 접속 확대",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XWkZ3UzRLOWUzajNpeXpRWDAtUDNkX3d5eUdBaHdWX20wNklGY1h1UF95T085SmJ3NWx3M2dldVJIRjBkUDBfb0oxcC1ScUNvN0xrc0ZMUV9FeFRzVUpFMzRDdw?oc=5",
-      "source": "에너지경제신문",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:05:07 GMT"
-    },
-    {
-      "title": "서울에너지드림센터, 제2차 통합운영위원회 개최",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xbTZ0N3NFTk1VU1o1dFVLZkNFQkotMDVibnVVZWRjRTIyaXVOTWp3X0lGUURrVWMtXzRUNnZ3YWZFeFQzNk1BNXUwMFBGWGxjdWQyQVdQNV92VEd5SXltYUNaOTE3Mnps?oc=5",
-      "source": "환경일보",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:59:39 GMT"
-    },
-    {
-      "title": "‘재생에너지 3배 확대’ 합의해놓고…韓 등 42개국만 목표 상향",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBITnZSTFlNckhfSFFYVDROSWx5U2V0N3d3NzRqR21ZU05hSFZVcWluLXhjREJVb0stZVVNWG9wN2Y4eWJaOV9vVjJvR1dFX1p4VzVEMVRxVHBJRm8xRFUwbEh3?oc=5",
-      "source": "뉴스;트리",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 04:46:36 GMT"
-    },
-    {
-      "title": "[기후테크이니셔티브] SMR·전기차·메가와트 충전·시민 태양광·탄소저장 도로…K-기후테크 시장 확장",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XLVdldEUxai1hUzBtenhFMkNjZnBDR2w2MUhSeWU5V0JGUVlabWR2TUsyUktaXzJfZWVNSlZPMS0xcHpIS1VTcFBxVjNldw?oc=5",
-      "source": "전자신문",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 02:46:54 GMT"
-    },
-    {
-      "title": "'2026 충주 스마트그린 산업단지 RE100 네트워킹 세미나' 개최",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5neFV6enh5U05kc1kxSWVvWDJicE1ZVUY3VFV0VWF3bVlCU1NzUkVxMDBJZ0kwekx0Q3NMNHpKNWVzbGxYVUVwZ1h3M1E3MF9QRzlZZjNrbWozX2lxelZZTkJB?oc=5",
-      "source": "충청비즈",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:45:35 GMT"
-    },
-    {
-      "title": "전주시, 시민과 함께하는 기후위기 대응 본격화",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4SHdjY19LUDBvSHJlR244V2RzMklVckFPZG9tM1lqbmNtYTdIOThpUTRla3JQNWNSZEtGaEtDRFhxTXFMV0FidlhRbFRaMHdYYjFMRGhSZC1IU2NZd3lwa29tUE1PSGctWTRPMVdKZEw?oc=5",
-      "source": "산경일보",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:19:47 GMT"
-    },
-    {
-      "title": "“지역사회 에너지·환경 문제, 혁신으로 풀다”",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEZEptRlNGVjNZNGNJLW1JWld3OWlDMkxqb0UxUVExQi1Mcl9NUENkSnZNZ3lpWk1QWklodFFCcUlWWGgzUE9iVE53cVg3SmhrYk52cDZZRjZzYWlNRVlZV2JsbzV0N2UxR1ZXbw?oc=5",
-      "source": "복지타임즈",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 02:23:17 GMT"
-    },
-    {
-      "title": "한국남동발전, 국내 최대 해남 태양광 발전사업 금융약정 체결",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX3dFdWlCSXEtdkEtb2NyYnNmeGltNkwwa09iTUZ3Q0dGUWhqTXl1Y0NXcXFjcm1yY1JyYUlLbHJvODV6cGNsSkx2MEtzQWw4Z1ROWGYyYWstZFR0Mzc3QlJfMnNXVldfdU9YdHVFbFhiQmZZVVRERmxmYy1EQXNhTEw0QTJoVFFMcUpjbjl3?oc=5",
-      "source": "국제신문",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:08:00 GMT"
-    },
-    {
-      "title": "엔라이튼, 전력시장 활성화 공로로 기후부 장관 표창",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BbE1jZl9jYU1fMDV1VXZWRjhWdTNGbldfeDREMWRWYjZad2lCZ0l2VDB2NGNHZW9MUFZPeVhvOEM0c19JWXlXUnh5S2RpZjlSbDBDZkpyMXlmSFRiR2pEVzctQmJ0M2vSAWtBVV95cUxQTVlHTFlyck5GSWF3YjFEUndZa3B2Vi1pTUNVRkZTZ1BfbEZ3bmsxWDlFUWdlTDdVd2RvLTBCampQbWJoaF8zZURxMUtRT0k1dHdQbDVwYU1ySUhwUmlxSG1fb3NMbFEwSjJpRQ?oc=5",
-      "source": "이투뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 04:13:54 GMT"
-    },
-    {
-      "title": "극한 엘니뇨 더 자주 발생할 수도…강수량 변화도 커진다",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9US0lqTHc3T3d6cDR4NU10cVdHRGlTbkVvOGF1dVZ1TTIzbEJwTUx2Z0d1RnRxRkF6OFFkLWFBXzZWTnE1NklQSDJoUWg4YlJKTGF6ZVdVcktKSER3U3c?oc=5",
-      "source": "기후에너지데이터뱅크",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:10:03 GMT"
-    },
-    {
-      "title": "KB국민은행 인니 \"내년 통신·기술, 인프라, 에너지 기업 집중 지원\"",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vX0U2TDBfajkxN1hwMmp0MUlrbjFkR1EyUHBQcGhWaVVwdzhtLW9lelpwSjdvQTNsYVl0cHNNR1FNLWRrcjctM0RrdzExamNUTmZtalJVM2xrQS1kMXZxRTN5aw?oc=5",
-      "source": "더구루",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 03:43:42 GMT"
-    },
-    {
-      "title": "전력거래소 ‘제21회 전력시장 워크숍’서 \"실시간 시장·가격입찰제·계통 통합 해법 모색\"",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TYzB6a1lVWTgyMklnY1dTTnVUZHdJS0FGbk8xUDhSQzJTMW9jRWJ3RXd5LVZJY1NKdWEzbWpJbzZEanN6V2lMa3NwNTg2OEFQOTRtaWlsTGJ2RUhMTWV2Z3RValJTLUU?oc=5",
-      "source": "산경e뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 03:09:55 GMT"
-    },
-    {
-      "title": "‘전력계통영향평가 제도 운영에 관한 규정’ 제정 및 시행",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WYm5DU25uZmRZdjFKRnhfUGhmYjZfcWJJSGttOTFveXRrU0dwSkhJeGNjWTRLUU1SQ04ycnR6Q3N5N0dZZXh0RHZQU2o2UGZxZGRpbS1ZaEVrQkVXU1Q1LXRodzBSUm9CRk05djR30gFyQVVfeXFMUEVaS195MlBUQTVNVEZ1MWZKX3pDYzBDMHluVlllT1h3TVhHU2x5aG90NUNrbnM5a2tCRjEzYmVuU2t0WFB0clNxa0ZMa2w3MGFtZklUWXNVZlBTZmhlbGROY1F5RVp6RmljU2dsay1YLVln?oc=5",
-      "source": "법률신문",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:08:03 GMT"
-    },
-    {
-      "title": "탄소중립·환경관리 우수 지방정부 6곳 시상…예천군 대통령상",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53WXBLMmQ3M3JLN2hwYUVSd1RLeTM1Vl9HQ2E1M0pOajIwOTBNdzFLUGlubkZUUTNCWUx5SU5JMUFMSkx4VTA0T0F0UWxIYnlMSWVoYTNlNkkxU0MxY3B6ddIBYEFVX3lxTE53WXBLMmQ3M3JLN2hwYUVSd1RLeTM1Vl9HQ2E1M0pOajIwOTBNdzFLUGlubkZUUTNCWUx5SU5JMUFMSkx4VTA0T0F0UWxIYnlMSWVoYTNlNkkxU0MxY3B6dQ?oc=5",
-      "source": "연합뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 03:00:17 GMT"
-    },
-    {
-      "title": "기후부, 폐플라스틱 순환자원 과제 참여 공모",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wLUdPajBhd1YzQVNzZUw1bWZpRXQtMko3eTFNTW9reFNRTVdVLVc1NWx4end0LWlPWHpSR1V6d1I4LXVrNjQtOTF2cnN5RFJwMlJycEVTeDhLLUVjdl9oQ1VJam9IdzAyQ0xFRA?oc=5",
-      "source": "투데이에너지",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:28:21 GMT"
-    },
-    {
-      "title": "전주시, 시민 제안을 탄소중립 정책으로…‘전주 기후총회’ 추진",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41WTVHT3hrNUlaVjR6STV3eEdjR0dyclpLTXdPRkhuMWZDaGl3Y0cyOFdkTUc2RHJjeUxHYVAwN0pBR2hHOWgtb3N5OGg0Z2l1WDk4SlJTV191WGhVVk95VmhjeW1SREhzaV9COFdVNFNLWXVlcVhMLXlyaEVQdw?oc=5",
-      "source": "더파워",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 06:09:01 GMT"
-    },
-    {
-      "title": "통영 욕지도 해상풍력 7년 갈등 실마리…어민·사업자 피해 보상 논의",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00MlVoUmNvUjIzSjdHRVdvZU5rQ1VOY3hYUFJqUnc1Tlp5Wjl5MGxlQm44Mi1DU0stN3pkU3Y2VWhVZFFienkzeVVhcTFmZmQtdTR0Qzh2RkU3WWc?oc=5",
-      "source": "에너지경제신문",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:58:51 GMT"
-    },
-    {
-      "title": "엔라이튼, 전력시장 발전 유공 기후에너지환경부 장관표창 수상",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82c1AwZVQ0Y2s3cnl1UFFGV1dzVWo4OWhhdkNHeUZZNU9Xa3Y4RUNYUFQ0WS1wWk1PYU04ZVFKVExHNUNNeENQdFJYVUJFeWtEa3k3WEZQaXNzdEV5VzdPR1ZwR2dyMXNwWlF5OQ?oc=5",
-      "source": "ESG경제",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:27:38 GMT"
-    },
-    {
-      "title": "베스타스, 천지에너지풍력에 6.2MW급 풍력터빈 공급",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wNXVIcG1LWUdQWW4wUDg4aHlSWHlvN0tXWVRuR2R3Y2toVUN1cFBNVm8tbExzTzBxOHNvbTlvVUp1M1Z1TDNydXdDTUhLR2VTYVEydGVTX2NGZjdVRkhZZXBoUHpYUQ?oc=5",
-      "source": "일렉트릭파워",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 02:16:00 GMT"
-    },
-    {
-      "title": "자가발전설비 재생에너지로 바꾸면 탄소크레딧…기업이 충족해야 할 조건은?",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tR2c3QlA5T09BSjF4T3FoQUY0SExyM2QyZUYzM1U4ZEVfVWZiQmk2QjdOQjExOVoxSkRjNlNPbVhNUW41S0NrRjJBLVJrVC10UmFBLWRmbTlsUnpGLWRuNENzQ1Z0NHNJdEE?oc=5",
-      "source": "임팩트온",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:08:03 GMT"
-    },
-    {
-      "title": "한전KDN, 민간과 연구소기업 설립…에너지 딥테크 사업화 속도",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsUS1tV0w5WTBGQjNBTEFoelBhTU5FWHRscUZSd3llV2NoMnpuQmd5NHBlaXQ1bkVJZi1hMFlvWHVUN1ZnYklWUzg3cFFfMlJoc1EyUk1CMzhDeWEzUFBfMjZGdDd0SDZD0gFsQVVfeXFMUEN5U0FNeXRULWFMYURiRDZEdmRQVXNyTDlpNWZGRDBMOXZFaWhKcHNGa1ctdkpwa3g2S3ZZMDM2MDlHdE50aFVzQ3RWejZoNWtIUWd6SVpvaGNnT25LUExYZlFmNjVBZTVLOGZS?oc=5",
-      "source": "정보통신신문",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:09:08 GMT"
-    },
-    {
-      "title": "남동발전, 국내 최대 '해남 태양광 발전사업' 금융약정 체결",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhUnhWWVU4WWs0RHJXUjBuX0xKblFpbXlJaDFNQ2QtMlZjb2t0bm9CNVBLTnFyVmdjOHNydWJ5UGoxSzZsR3d6VktpWjN5VU1QZVBsR1BYWFFpMm91QU15WndoMnNteW9iUXl0ZnhDbnQ?oc=5",
-      "source": "연합인포맥스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:44:58 GMT"
-    },
-    {
-      "title": "中 장관 빠진 한중일 ‘환경장관회의’…기후협력 공동합의문 채택",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kSnVLQTlnVVEwcTJWNHZGYmJja21iSlVLWW9NQzZDdDZ2Rmt5dTZHSnU1RDl4Ym1xNDZJRjVweloyX2hPS05Mb0x6UVlabWhxc096LU5reV9WaWRpWFl6WV9B?oc=5",
-      "source": "뉴스;트리",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:25:15 GMT"
-    },
-    {
-      "title": "경기도, 한파·폭설 피해도 기후보험 보장…진단비 15만 원, 사고위로금 30만 원",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LcjM2ellBWG5RNXRPX0VSN013ZkJiMjhTVXF3ODZDN1R5dTV0NjVDN3dkSTlkWGVIN1FwRENOSWdDSzdrYjREUEhMd1FOVmdtdGVnZUp6djJDdjlDY1E?oc=5",
-      "source": "한국방송뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 04:32:04 GMT"
-    },
-    {
-      "title": "국립군산대 앵커사업단 '2026 새만금신재생에너지 동계포럼' 개최.. 해상풍력 산업생태계 조성 논의",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmZWxOaGxBUFU3a1J3Q1JSaU1SR0FaXzBfZ3lDNTVXN2RPcGJKOG14d2d2cmtZSEFRWVNlVHUzRWlpMllXSU1XRXRnV3pzSGswUGRtdHRjLUsyNFRNRlZsYWQzTnA0ZDRRSDlIYg?oc=5",
-      "source": "베리타스알파",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 03:13:49 GMT"
-    },
-    {
-      "title": "남동발전, 국내 최대 해남 태양광에 5819억원 PF 조달",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56aDJGalY5NVRROUFLeElPQXc1TlB3c1VXa0labW0zSXdaeTIxYU4xcERnNVF3OXctemVaU2dweTZoTmpTSWFENzUweHVDOGZIZzQzcmlUTDBHZDNETFEzdWhWWVpLbmtYODRXdtIBcEFVX3lxTE5Bb0pMOVA3Ni1NOEhzQ1VySTEzZUxWM0NoNElGUnZCYkRLZmhQd3FHUlRYVWRNdlgwbEpSOTMyekZWa3hfVVdOVHJJdWxKRjZvRkdReVpManVjRlpfVlNMVFd4ODZ2ZTI1Q2MwNjk4Z2E?oc=5",
-      "source": "전기신문",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 00:55:40 GMT"
-    },
-    {
-      "title": "[전북자치도] 기후부와 햇빛소득마을 현장 소통…사업 추진 속도 낸다",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nVV9VSlZJeTM4c2NPcnhpY1FDM2o5bUpac2ZsY0FZcjdCY01aMFRnTEpxU0RUZVdsbDZSSnY0SlFxS2ZJRk16QW00RG9oOHhscGdhTXFBVlVTLXZIbjE0Zlg2X1hLQm5CVzUtQmxsQzZSdw?oc=5",
-      "source": "월간친환경",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 04:47:41 GMT"
-    },
-    {
-      "title": "전주시, 시민 참여형 기후총회 추진…탄소중립 정책 발굴",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBybWx0M20wNHJWOWw4MUFfNC1vOVNLRXZyZlJOOEhBeXNhdTJsMDFXLV9MQ1oxYXpKQW9zbGEyVWNOaTV6Zlg1NVBkM0xHam1yUXJTQUZLTU5IaDl1?oc=5",
-      "source": "뉴스핌",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 02:08:00 GMT"
-    },
-    {
-      "title": "남동발전, 해남 태양광 발전사업 금융약정 체결…5819억원 규모",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tVHVjRUdpaWxzRzZMZC12UVVSZzRPa0w4QjgtWHVmUzlmR0dvbFVYczN3MTZzY3c3UTFJdmhGcm9FRTY2eDU0TVRNQlFmZ1Q3dTZJd0tpOWFOZEtua3NSS0NFVThyYnp6cXJsTHF30gFwQVVfeXFMTVh6TXFtQ2ZuSzQ5VGNSZV9XcDhDTTFiX1k1VHlMY0VFTjFPUlZZS0RpNFFMV1U0b3dfTlJmVGZkU1dlTF9oY25jXzZGc3pyYTRaUEw0RFJNc2RsMHJ6Z2RqNzA2TkZFd19Ud2RKMUlzdA?oc=5",
-      "source": "에너지플랫폼뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:43:39 GMT"
-    },
-    {
-      "title": "일본 도쿄증권거래소, 내년 4월 해외 탄소크레딧 거래 개시…의무 배출권시장 상쇄 수요 대응",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zeE9oOGFYcWxIbHBkdktBcTEtWnJGNFE0V0hnTlFBelBGZW5oZC05Sms5bW5oSHN6WXUyRHo4MFNtVFZIbEFOdmtUQ3JEdm9hRXZ6OUxnVUJNTVFzOWExMml4eTBSb19uWHc?oc=5",
-      "source": "임팩트온",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 00:50:34 GMT"
-    },
-    {
-      "title": "교사가 만든 에너지교육 전국으로…에너지정보문화재단 성과 공유",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50TUoxckg0WGR2ZUdDbjU1dnhOSFVKdUhGRXFNZWJHS3hpTkZpNkpnd3RfNmVkSHpGNWhSbGZRTWQyaDQ5WTNEcHdFMzdrU1hmdm9odW5Kb3V2VWN5UENxSjRNLXIzR1BSeHJaOdIBcEFVX3lxTE9MMEs2TU5QUW9pU1JRemdFVllKOWF1cl9JZzdnbm9vMTNVY21QLVhNU2lCazdWUllTV0ZMTUo1ckhHcUtrcEdiZUcxemxFV1hmVGFaQXYyY1FCLV9McEdGXzA0b01FMm8yX1N5SHNLV0s?oc=5",
-      "source": "전기신문",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 00:47:08 GMT"
-    },
-    {
-      "title": "전력거래소, '제21회 전력시장 워크숍' 개최",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kWjlRSjFGNVgyQW10Z1hyXzdrZ0lkRGN1ZHhCQ0JaeEd5UDBONjlWZHhIZkhnSHlweFplRlhZR3lpYTlBcmVRbFpTdk12SGZodFM5LUlKQVd3XzE5NmdmaFJORUhqdjEza2xJ?oc=5",
-      "source": "일간투데이",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 04:24:01 GMT"
-    },
-    {
-      "title": "호르무즈 위기, 인도 에너지 공급망 재편…중동산 줄이고 미국산 LPG 확대",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE02V1RIam5EVHJBS0w1Rm5YeDBqbWJvNFF3ejBScnJNNHJxLUpiQ0t2cUFFSzBaWUUtSTVvRWEzbmVIaGJQZjctWTlJNGlXMlNUTGo4NU1QNFRQR0VtUzI3SUUyWF92NXRfWHYxLTVGc2hvQQ?oc=5",
-      "source": "에너지데일리",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 03:57:56 GMT"
-    },
-    {
-      "title": "익산시-한전, 농촌 재생에너지 활성화 맞손",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12YzNSMm9sc3NNWUlIZEg5U2RaODc1RmZnLWVjbUVEc0stZ3FuUjAzSVk1aG1Fb0hHc0taQnN4bEN2MzQ0NW5PMHB5aw?oc=5",
-      "source": "아이뉴스24",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:06:03 GMT"
-    },
-    {
-      "title": "경기도 '경기 기후보험' 혜택 활용 강조",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1saFI1Ukc2WktpRmI3UU4zcHlSQjg5clFjNGtwczNMZWs0M05zdmN6ajN3d0V0aEtFcVRBc2Jvbzl3aUlidkxHckk5djh0SFZXNWRkWUpCU0JNaXFuNTRzWGRHdmY1Snc?oc=5",
-      "source": "양평시민의소리",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 03:54:56 GMT"
-    },
-    {
-      "title": "[정책브리핑] 한·중·일, 韓 주도 기후변화 정책대화로 협력 강화",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BUUNvZ2l6eWVJSklZa0JGb3Bsc01vaDB0eU5FRFRBc2xoenBSaGV2UzVvM1B3SWJDSlJuWG1SdU1yb1UzdTZvYUFTa3o1M1VLcXFRZzJhbmlMRDZkVUtZSzhYSDl3UlN3RkRCSQ?oc=5",
-      "source": "ESG경제",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 00:10:01 GMT"
-    },
-    {
-      "title": "미세먼지 예보, 응급의료 이용률 낮춰…연간 1000억원 절감 효과",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iYW1OZHZSb0J0Qlc5QUlWejNLeG84UWM2OTFDOHVKbjJhbjIzQ0pFb25lZ0dIZVlMQ2FEc3kyazdZNFZPNFNGLVhvcWNGSzhTSzlVSlRnYUp3Q2Jod1E?oc=5",
-      "source": "기후에너지데이터뱅크",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:10:03 GMT"
-    },
-    {
-      "title": "위존, 한화토탈에너지스와 산업안전 AI 실증…바이브 코딩 통한 자체 개발 지원",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54cGVxUkIzdV9nU2pMSHFPNEJsdzlaVmNWbzhJN0JVa05GUk9vZ3pFR0RKWlFUUHpvTTlOaXo4akRWUTY3OFJmSUU2Q185UDJtTkFYWi04RFBMWDJNWjRHQjNUbGtrTUYzc0E?oc=5",
-      "source": "AI타임스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 02:35:00 GMT"
-    },
-    {
-      "title": "[에너지이슈] 기후부, RPS 체제 마지막 육상풍력 300MW 공고...‘공공트랙 70MW’ 첫 신설",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEaGlvbHRteEk2b0tMQ1ktdk0zQWk4QlRELW80c2RQWnBpR3BSazlVaFBuczg3N0hOZHowT2dsRld5N3NRbzgwRkVEaXZEdy1CUnRSdkFyZDNXX1ZETnhnRlJ4R3FOc00?oc=5",
-      "source": "산경e뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 03:32:54 GMT"
-    },
-    {
-      "title": "기후부, 환경관리 우수 지자체 6곳 선정…대통령상은 예천군",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51ZGJRaUtMaFhMTncwdy1KcVA3dDdZY3l0ZEh4R1pIV2otRXBkWTVWb2dFai1IVXJhSGJwQ19JRjd5ZU1acnREYTc0MTNFSWNuelRQR1JYSXU4aXM0YnNzU0Znak9pbzlLa1MyVzEyUi1wOWYxQkZFR9IBeEFVX3lxTE51ZGJRaUtMaFhMTncwdy1KcVA3dDdZY3l0ZEh4R1pIV2otRXBkWTVWb2dFai1IVXJhSGJwQ19JRjd5ZU1acnREYTc0MTNFSWNuelRQR1JYSXU4aXM0YnNzU0Znak9pbzlLa1MyVzEyUi1wOWYxQkZFRw?oc=5",
-      "source": "뉴시스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 03:00:00 GMT"
-    },
-    {
-      "title": "재생에너지 융자 4000억·녹색금융 1000억 감액…해외 LNG 사업 재검토 의견도",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aTHl6OGtQX3BZNi1LU1NoYm12WjRjZlhtdDg4WFg0Z01VR0c3ZTRaQzc4V3FUV3h0b2Q0cEdUN3o2MEFyNG1VOU04a0xQSDlKY21hbkVWRXRnS1R1dm11SGFhai1PQnF6cnRTatIBcEFVX3lxTFBmb01IZ0NobFY3dGhoekx5eGwtR0lMQ0wtMzRQSE8zRzNkb1gzd282UmJfWmpBUG1QRHdTS2pkQjFNdHdSdUpXek9mYWJwdk5GanpPbXFKTUVIaTdVNlRYRlRsczFLV1pfLUNoczFMNGQ?oc=5",
-      "source": "전기신문",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 00:40:53 GMT"
-    },
-    {
-      "title": "﻿엔라이튼, 전력시장 발전 기여…기후부 장관 표창 ‘영예’",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sWXdGSWtWUFhUUUl4ZG1NQUd6cTduTXdQU3oycHFfbkJIUDJ2S3FSa3dIMDhxT3lHU3RkTnB4Q0xCb0d1VUI1MC1aX3pQRGtuNnNuNWJqa3Y1U05mUFdGNGdJaXpBYTd5d0tVUdIBcEFVX3lxTE1UQ2lkYTNQTlA4T0FGdS1UN2FZX0tlaElNbDFkRDdON2pFNjFZR204alFGRDNyVzlqRTM1WWhDX1Fla0ctMjlXZGZVem5YQlROcWdlSEVlWmE3ZXFXN2dBMWpOVFhHVmw0VWNqdE5UTHE?oc=5",
-      "source": "에너지플랫폼뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 00:03:55 GMT"
-    },
-    {
-      "title": "'발전공기업 통합본사' 유치 빨간불?…부안군 \"에너지 전환 새 기회 선점하자\"",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45N2V1dFhZUVY4alRQTjltTjY5U0VzeXBKNGdCeHh2T2Q1YUJ1dEhKUmo4Znp6Ukw0QmJXZW82OUNUWWhxUHFRQTV0TFI1QTROTF9MS291TFVzdzktSk9BMmVKNWg4YjQ0a3F3?oc=5",
-      "source": "프레시안",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 04:43:38 GMT"
-    },
-    {
-      "title": "“기후위기 극복 대책 유기농업 확대 시급”",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tX2pOZUhkLXJreS02bFQwTk9CZ21aQ0VURU9RblRKRXZVZHY2dWpUYkRfSXp4VE52TG9WMkFNUjRKUWFDUS13dllwNVJWRnB0Z0wwdm5HUjVmTmotS19zdFljbzN4ZEh5N3pKMjdyVQ?oc=5",
-      "source": "제주도민일보",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:06:28 GMT"
-    },
-    {
-      "title": "쿠팡, 에너지 취약계층 200가구에 난방키트 지원",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DNGt4bzZnY1E2WVBSeUxCUHR3clZibE9naU1LWEYwWUE4WGZvZmsweF9nc2hCdlFWV2lUWUJmY01ZbnlUank0NEdKbEdhLTJxdzdPTmVKaEw5Zmtl?oc=5",
-      "source": "뉴스핌",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:43:00 GMT"
-    },
-    {
-      "title": "[게시판] 쿠팡, 에너지 취약층 200가구에 난방용품·식료품 지원",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Cb01lMnlQUzVvLVkxalRobjMtZ3ZieGZVVXpNRmM5MUlHcThvUGdGWFhvb1dOdTlaWmw1TjE4ay1icmdGSWRES2xQSW1LdU15NVZVYWFLY2VveWpXU2VKRUlYTlpXS0l4VEhIbHF3N0pCcTJu?oc=5",
-      "source": "연합뉴스 한민족센터",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:27:08 GMT"
-    },
-    {
-      "title": "한파에 동상·빙판길 낙상까지 ··· 경기도, '기후보험' 지원 확대",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91eXlTZEhUTkVHckF4TEdSaVJ5S0VSZXRTZ0t5MkFoMFJ0WDhfN3NCWlhYa0x5UkIwUkxtQlhhcWdiV2dLVEZONURnUUZUVE9ybWxuZXl4MzI1cDk2UTJwb1g3YkRuNmZ4eGdvN29R0gFuQVVfeXFMT3V5eVNkSFRORUdyQXhMR1JpUnlLRVJldFNnS3kyQWgwUnRYOF83c0JaWFhrTHlSQjBSTG1CWGFxZ2JXZ0tURk41RGdRRlRUT3JtbG5leXgzMjVwOTZRMnBvWDdiRG42Znh4Z283b1E?oc=5",
-      "source": "광명포스트",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 04:05:28 GMT"
-    },
-    {
-      "title": "에너지정보문화재단, ‘에너지소양 교육 교사 연구회 성과공유회’ 성료",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUOGQwNW4tNzFWQnZUd3FQRFlBai1kSDQ1bTR5c3dhLTBocTNNdHAxUnAyWmR1aGdRWkxfMENhZlZsODdDeENvV1gwYzI0TkgyQmpHcEVuWUlBSkxaVUluc29Wb1RTXzdiRGtQVk5n0gFwQVVfeXFMUGJfYTFSSFUxWWhNMmxlT2pKTW1ZeEZOd1NYQzU5YXp4N2pOSVJnUXBVdllwMW1XZXFFZlJsbUJxZWg3LVF3UDU5ZF9BTUpZREdfTlNMU3MzU1BRbzQ0cVdZdW1LN0Zocm9ncGFsVEtMcQ?oc=5",
-      "source": "에너지플랫폼뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:59:03 GMT"
-    },
-    {
-      "title": "전기차 보조금 원전 홀대가 부른 영·호남 갈등",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzWXp0a0Z3a1NiRU1fRktCRDV6OWFmUGF6dWVFTjAyOE9PQ24yc1dVRWo1czNCY0s5emx3RGpSRGtJUXFzTWg0RXI0S2tVN3NyVnJvZ3BxQ25OQWtvY01hLWgzSlBvWVNi0gFrQVVfeXFMT1d5bDNzMlBRaXlTZGxWS2xBeG5oSFdiRXoyWjVLVG03VEM0bUVITWtkTndZdXd3NzBRS0lmYkVLRG9IbVZpLThTcWlwbjJueVZGUjVhX1NqYjNUcHRKTEE3SzV3OUZOV2FCZjg?oc=5",
-      "source": "SDG뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:18:20 GMT"
-    },
-    {
-      "title": "기후부, 300MW 규모 하반기 육상풍력 경쟁입찰 공고",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02bHhodlYxc2JVT0J3ckUwMXJjOURJSThxc3RkRzlTdG5ZRkhPQ3FTajk1QnlVcUFIME04b09rb21fVjQyWDkzdjctSWxnRTVFWUpfcGwwX3haN00?oc=5",
-      "source": "경기일보",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 02:28:10 GMT"
-    },
-    {
-      "title": "'유해화학물질 온라인 불법유통, 민관이 함께 막는다'",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QVzl5UVpGSlNWUE10MUtoaW9qZUVGMGlWZjNLLU9saXZDMDdkUzhsY1hqNXVGQ3NlYzhKZkdKNV9kNDhPQUNUeFdQSmN3VDE4UXVaa0FtNEtIYnhZWUQzN1Z2aWhUWkl3ZldfUnBUMjhRdw?oc=5",
-      "source": "에너지데일리",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:24:36 GMT"
-    },
-    {
-      "title": "[EE칼럼] 베네수엘라 초중질유의 부활과 한국의 활용 전략은?",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BZEF0cXhnVE1DMko3Qkp6QmtpUTNPakZ6bjZTM3ZuaXlDaHJhaTlZWG1uVzRXYkQ3OXRIMEpNd29STWpFeUhWRDZUZWFGdk5uaVNpZ2xqYVExNmJlNGc?oc=5",
-      "source": "기후에너지데이터뱅크",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:10:02 GMT"
-    },
-    {
-      "title": "익산시·한전, 농촌 재생에너지 전력망 연계 협력…농업인 소득 기반 확대",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95bkNpazhKNmtlMGprNGR1SWpnRHpRNTdOamJkUmRrUE1Zcm4xMkc3X0hvM3F3TkQ4Zm1DWUMtSFg1ZGVFa3dTMkZvWW5lb29fYlpiZmhFc21WdXlJOExrb0dnaw?oc=5",
-      "source": "더펜뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:10:12 GMT"
-    },
-    {
-      "title": "브이피피랩, AI 기반 배전망 ESS 48MW 확보",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zZUJraGdIQk9BV3BFdUdVaWhEcnBrdUl1LTNrWlpNRDdsUE1tZkxJSTd6UFZLUmdndkdNNjllVU9JWkZnVmVQYkt2VmFlb2Q0bktPcHVfU0d2Sm1COTBqaHYzTVpzSmtIejNoXzdR?oc=5",
-      "source": "투데이에너지",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 02:31:12 GMT"
-    },
-    {
-      "title": "전력거래소 ‘제21회 전력시장 워크숍’ 성료",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DRVl5cjV2ZmdVdHpYTkpLUzhzYVhkSkF4MDBhU0hsYVl2Tl9SZl9ma3JYMTN2eDhEZWZ2bkJfalNsQXhnRTBkZy1PYXRNZ3BPaVRqSlVHTTZIZ2wyOHplTDVRZnQxOWxuTXJWYVdB?oc=5",
-      "source": "투데이에너지",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:59:06 GMT"
-    },
-    {
-      "title": "전력거래소, ‘제21회 전력시장 워크숍’ 개최",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aN1lfTkp4N2VWRHJkOFBXU2VHSjU3R252TVFOT3RfX2NoTFdvQlJhazJWdkJ4T0w2QzB0cy0zNlRzVlFNY01sSFZuQzZlVVJXSk1KQ3A4TGtHbUk3SlhRc29UUjQyTHhM?oc=5",
-      "source": "발전산업신문",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 03:10:09 GMT"
-    },
-    {
-      "title": "엔라이튼, 전력시장 발전 기여 공로 기후부 장관표창 수상",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11cFNIcV81QjFycjZxczBQellYeHJ3OHd2U3Y2U0UzcVVySVZRRXd3UzZydGtKX2R6LVFkYVBLMmNpMUdiUkhvMGM3ejA2dm9EMkVuaDVlaUlmMFZxY25YaG5iQ0N4LXA1WnlRbi1n?oc=5",
-      "source": "투데이에너지",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:10:09 GMT"
-    },
-    {
-      "title": "모햇, 햇살그린협동조합 11월 공시… 상업운전 태양광 180MW 돌파",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MVWFzOEVMOG1uZzdKelVNaFBhWjZ6eHBxR1ZfUERKcnZXQklPLVJmR3puTXZad00ybHExZ0V4SkZfamtTUGFHd2M2aklLbXN2akFRSHFkbVYwQmpjSG5HLTR2NGZGbTh0QjV6ZFZvTWU?oc=5",
-      "source": "솔라투데이",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:27:12 GMT"
-    },
-    {
-      "title": "보령시, 석탄발전 대체할 에너지 신산업 발굴",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRSjhaOGVVaGthLUFWWFhjZjM3Y2U2dE1ZUURsVktKdzJxTl9mcHgxWkNRbGlxS2NfNVpYcHczdDlJaTFTdHNoczVlSE5nczMzMDNuZDFlcDNvT2g2dWViUHRpcnozOTdpZUVwZQ?oc=5",
-      "source": "에이티엔뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:07:09 GMT"
-    },
-    {
-      "title": "중앙 환경 동아리 ‘RE:SKKU’, 2026 기후에너지어워드 대상 수상",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VblA0VWdzcV9weWR3Z0VlQzdZS3RmSGNUTW15SV9DQWxwbzhRUWx1ZVNabzhnTHZIVDRfdWd1cURQY2FVQi1YZDRrWEl4NjdSWENqa2QzN1Fvb25uX1pLZEpKdGNoa2JES1JpTjhB?oc=5",
-      "source": "www.spressnews.com",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 02:26:29 GMT"
-    },
-    {
-      "title": "한전KDN 첫 연구소기업 출범... 태양광 핵심부품 국산화 추진",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13T3cxVUphQTQ4ekkzR0pfUmxVQjhWeDh6NlJReWJBMkRnWVVybUZ0ZWk5SnZrejhfME90TnN1LXV6UVU2Q1JHcWZBa2V2MU9aUkU4QS02YVJiQ1FFNFJjTnNNZXpEX2JPOThWNUE2aHpZeTg?oc=5",
-      "source": "충남일보",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 06:14:37 GMT"
-    },
-    {
-      "title": "경찰, LG에너지솔루션 해킹 사건 직접 수사 … \"관련 자료 확보해 분석 중\"",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wU2wwZGJJTGFXRzM4UDd2WkpxNUVIajIwUWdzX0M0TTE2MmlLUV9kRy1UNEgwaVlBdFh0TGFNMEwxRHBGVkNwaFdpVkVjdzhaaTlDWFZJcnJLcDREN2R3STMtT1RYNmI4aHlSdExIRHFSdDlFUGtoOGJCVdIBgAFBVV95cUxOUFZrVTY3SU40U2lRM01IQzl3WXhaeVRjX2VUTEtuOWpUR0dKNXlQTUFUNXEtTU42MVZhbGQtd2FKTFQ1dE95V3FucVprV29GLVBIOENqd0pMcmlPcU95VmFTbHN3RXNXN3RMdE5XclJzWWJKVGhhcldnVmk2dHM3Ng?oc=5",
-      "source": "뉴데일리",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 04:27:02 GMT"
-    },
-    {
-      "title": "김성환 장관, 순창 햇빛소득마을 방문… 태양광 계통연계 논의",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Sa29oUk1MUGNWQ1FtaTU2clFYYzVCNFFkTU8tYUNjV2ZVdzF1OFF3ZkQ0eGxuLTN4eExqdDREdHhJN2JYVWI5eHgwVjRyN3l6OFdWRDlUOGRGV3FUTi1Jdng0Vy1kMDBsbWctNmFlVEc?oc=5",
-      "source": "솔라투데이",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:27:12 GMT"
-    },
-    {
-      "title": "[경제+] 태양광이 최대 전원으로...中, 전체 발전량 40%가 녹색 전력",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50NktMcFNzUjFNdEF2SUY2N0FuRU1LaEk5enZZYjRBOE1zUE1FTUNBSm10Q1lGZXVoS3J5Y25YbnBZUGRsc1VWb2c5YUpvYWJmSWJORHpMNGpuZjFSUGctQVBRSGtDem9zeGtj?oc=5",
-      "source": "서울뉴스통신",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 04:16:27 GMT"
-    },
-    {
-      "title": "충남도, 간척 도유지 116MW 태양광 추진… 주민수익 공유",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXV2FYRUxtN1VDSFpOMF82eUNJVGhKS25oeFBFVVNfYV9lNkhySUlRaFhidnQ1Y081aUltdTJjWWFSUDhfem1DX0dUWkZrcThRakVNQUE0Q3BHbWkwYk5nRUpSSWsyeU4wMnpBZVFBd2Y?oc=5",
-      "source": "솔라투데이",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:27:12 GMT"
-    },
-    {
-      "title": "익산시·한전, 농촌 재생에너지 활성화 맞손…전력망 연계 기반 마련",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xUGk0cXNIa3ZIS3NpcWVNVy13aTFBekowbVhKcDhwMUFjUWl1TElfb01SQnZJaVBRUEdUOGNDWFB0YlJtZGlHb2xGSS1aZHFfQk1TeENwMkloSExvM003UU5zdEtiVWp3a3RRUW53?oc=5",
-      "source": "뉴스홈(newshome)",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 04:58:28 GMT"
-    },
-    {
-      "title": "엔라이튼, 전력시장 발전 공로로 ‘기후에너지환경부 장관표창’ 수상",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40NEU4TVc2M2U1NFRyRUwxMENVUHF1TjVqbU9oQkdONmQ3MzI4QWFGNnhLdDNtRGZGMnNxWkJJdXd6cW4yQVZtNXpFMjBfemNZRmdaX0lPZ3E5U1pNUHd5a0t4SW52dEp0S0ZkV3lLdm1nUQ?oc=5",
-      "source": "인더스트리뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 00:58:47 GMT"
-    },
-    {
-      "title": "남동발전, 6846억 해남 태양광 ‘본궤도’…국내 최대 재생에너지 거점 조성",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xUTNHSGRtNEdXNGZXcFA5dm0ydkxlb1JXSGMwQy1VNW1salBRdHpWLWh2VkVzX3hzY18weXU4aGVLQmlOX19qU3lXWG9DNEhTa2RBRjBJN2VBeXFCMXplQXIwUkdjV2RBaUZVZWZkUXFQQQ?oc=5",
-      "source": "인더스트리뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:19:19 GMT"
-    },
-    {
-      "title": "기후에너지환경부, 부안 줄포만 람사르습지와 노을빛 정원 국가생태관광지역으로 지정",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOSEduZWpsbS1wckI2RW02ejlzNlZibHM1WU03bmRTc3hTaGM0QXk5S3I4dVFJSjhCVnFyOUE0UmRld25XaG5FOThXd1Fmb054bXdTRXBGNUVZT29ldzk5NzEyOFBXYkhaTE9v?oc=5",
-      "source": "전북도민일보",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 04:40:00 GMT"
-    },
-    {
-      "title": "대우건설, 도시정비 수주 8조원 돌파…창사 이래 최대 실적",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IRWpCYkpRLWg0alV3cDluSzRDZ3k4aEdDc0ZJdmJHQmpnTEVrR0JGNFBfQUJSSzFFU0ttV2YxZnhyclRveDZjRmRZc3hmcWxvYVhOVlBJZUlicVhDTUE?oc=5",
-      "source": "기후에너지데이터뱅크",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 06:10:02 GMT"
-    },
-    {
-      "title": "전력거래소 가격입찰제·재생에너지 중앙자원화 해외사례 공유...제21회 전력시장 워크숍",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wSXZvbTBmVHdCOERtbjRWTko5SVh6MWo0VzZLaEFlRmUyRFRtbnhHMTZFV0t4TEhVRlc4dVJtaEF2VVdvQ3pZa0hvN0pEVmNrbjd1YjJ3S1dEOWpMYkpvZnhpM2Qzdk9hVXQxNDlOVEo?oc=5",
-      "source": "에너지코리아뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 02:53:12 GMT"
-    },
-    {
-      "title": "이영호 엔라이튼 대표, 기후부 장관 표창 수상",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CdXNjdGw3MU9TYXBLVW9Nb2JWamRoUi12UVgzemRNTi1LVzYtTEpOdDhBOW1IRGV5OE1qNExNTGF4ZTRra3l5ZkJHUU1kdDZ5MUVHdkl3?oc=5",
-      "source": "지디넷코리아",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 01:48:02 GMT"
-    },
-    {
-      "title": "남동발전, 400MW급 해남 태양광 발전사업 금융약정 체결",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50U0s3V0NBNkw3RTgtZVY4R2Z3SHNuUzlwQWg1ZG5UcjlCLW8xSUV6cU1laFN5THduSWFCQmtVVlZaT0pUdENUMTZibkRvZkJ0d2JvTk1WQTBMdGRveC00SWFtVl8xVGNoeFA4?oc=5",
-      "source": "CNB뉴스",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 03:00:56 GMT"
-    },
-    {
-      "title": "환경표지인증 취소, 3년간 464건…제품 안전성·인증보다 중요한 건 ‘사후 관리’",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WTHVjZXJndTcyN2J6NHNuaXNrQ1VDRDhQbnU3LWI3aVFqMDkyamRuNGhtMURFOVFhYTVNbWhZT3R3QkhNWEdsSVlic1ZZRmk0cmtoS0FXTHI2ekk?oc=5",
-      "source": "에너지경제신문",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 05:23:38 GMT"
-    },
-    {
-      "title": "한전KDN, 민간기업과 태양광 마이크로인버터 국산화 나선다",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ld2ljT0c3OUhydk14WFd2Mm9Xd2NhbU5fWGVMaGI5d1o5WDdWQXNYX3lSVXcyZjF2RFZDamRabGd1QXRnUFV0RFJPZGhFMjZCc1NDQmxaWVM4LUc3S3ZnZ1ZQRDhkdw?oc=5",
-      "source": "이로운넷",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 03:49:09 GMT"
-    },
-    {
-      "title": "SK하이닉스에 전력 공급… 한국남동발전, 해남 태양광에 금융조달 협약",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90SkFpZk9aRUMxY043anpWaVFsdHdsUFhmYmF6dUNYOFoxaE54TkZsbTlJMDd3WFk5WDQwbVctZlBvRFdSS2R4dVdPWXhkQTdoZ04zTDVVZ0RpazN2TXRtOWNORHA3OWF4VFE?oc=5",
-      "source": "천지일보",
-      "group": "기타",
-      "priority": 3,
-      "date": "Mon, 21 Dec 2026 03:20:34 GMT"
     }
   ]
 }
